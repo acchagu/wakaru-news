@@ -1,11 +1,46 @@
 {
-  "updated_at": "2026-11-29T01:16:14+00:00",
+  "updated_at": "2026-11-29T08:50:41+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "無登録で暗号資産交換業を行う者（BeyonBank）に対する警告書の発出について公表しました。",
+      "link": "https://www.fsa.go.jp/policy/virtual_currency02/beyonbank_keikokushiryo.pdf",
+      "date": "2026-11-27 18:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「量子コンピューティングが金融市場に与える影響」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/ios/20261127/20261127-1.html",
+      "date": "2026-11-27 14:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「金融資産のトークン化：2026年モニタリングレポート」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/ios/20261127/20261127-2.html",
+      "date": "2026-11-27 14:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「『資産運用におけるサステナビリティに関連した実務、方針、手続及び開示に関する提言』の実施に係るテーマ別レビュー」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/ios/20261127/20261127-3.html",
+      "date": "2026-11-27 14:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "国際関係,監査監督機関国際フォーラムによる「監査業界への新形態の投資に関するレポート」について公表しました。",
+      "link": "https://www.fsa.go.jp/ifiar/20261127.html",
+      "date": "2026-11-27 10:25"
+    },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月27日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261127.pdf",
+      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261127.pdf",
       "date": "2026-11-27 08:40"
     },
     {
@@ -109,6 +144,13 @@
     {
       "category": "お金",
       "source": "金融庁",
+      "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第３回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261126.html",
+      "date": "2026-11-26 18:30"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
       "title": "国際関係,金融安定理事会による「グローバルなシステム上重要な銀行（G-SIB）の2026年リスト」を公表しました。",
       "link": "https://www.fsa.go.jp/inter/fsf/20261126/20261126.html",
       "date": "2026-11-26 17:00"
@@ -117,7 +159,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月26日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261126.pdf",
+      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261126.pdf",
       "date": "2026-11-26 08:40"
     },
     {
@@ -132,6 +174,13 @@
       "source": "日本銀行",
       "title": "令和8年度上半期末の日本銀行保有外貨資産の残高",
       "link": "http://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf",
+      "date": "2026-11-26 07:10"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "令和8年度上半期末の日本銀行保有外貨資産の残高",
+      "link": "https://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf",
       "date": "2026-11-26 07:10"
     },
     {
@@ -173,21 +222,21 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "「民間金融機関の資産・負債」の訂正について",
-      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261126a.htm",
+      "link": "https://www.boj.or.jp/statistics/outline/notice_2026/not261126a.htm",
       "date": "2026-11-25 23:50"
     },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
-      "link": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
+      "link": "https://www.boj.or.jp/statistics/outline/note/notest32.htm",
       "date": "2026-11-25 23:50"
     },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月25日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261125.pdf",
+      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261125.pdf",
       "date": "2026-11-25 08:40"
     },
     {
@@ -195,6 +244,13 @@
       "source": "日本銀行",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx",
+      "date": "2026-11-25 08:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "link": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx",
       "date": "2026-11-25 08:00"
     },
     {
@@ -220,6 +276,13 @@
     },
     {
       "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "営業毎旬報告（11月20日現在）",
+      "link": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261120.htm",
+      "date": "2026-11-25 01:00"
+    },
+    {
+      "category": "お金",
       "source": "日本銀行",
       "title": "貸出約定平均金利（9月）",
       "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
@@ -234,44 +297,23 @@
     },
     {
       "category": "お金",
-      "source": "金融庁",
-      "title": "「AI等の健全な利活用の推進に関する研究会」（第１回）議事次第について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261124.html",
-      "date": "2026-11-24 17:00"
+      "source": "日本銀行 統計",
+      "title": "貸出約定平均金利（9月）",
+      "link": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
+      "date": "2026-11-24 23:50"
     },
     {
       "category": "お金",
-      "source": "金融庁",
-      "title": "国際関係,金融安定理事会による「金融機関の実効的な破綻処理の枠組みの主要な特性」に整合的な破綻処理計画基準に服する保険会社のリストを公表しました。",
-      "link": "https://www.fsa.go.jp/inter/fsf/20261124/20261124.html",
-      "date": "2026-11-24 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "国際関係,バーゼル銀行監督委員会による議事要旨について公表しました。",
-      "link": "https://www.fsa.go.jp/inter/bis/20261124/20261124.html",
-      "date": "2026-11-24 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "令和８年11月20日からの大雪に係る災害等に対する金融上の措置について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261124.html",
-      "date": "2026-11-24 16:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "「金融商品取引業者等向けの総合的な監督指針」の一部改正について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/shouken/20261124/20261124.html",
-      "date": "2026-11-24 15:00"
+      "source": "日本銀行 統計",
+      "title": "企業向けサービス価格指数（10月）",
+      "link": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2610.pdf",
+      "date": "2026-11-24 23:50"
     },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月24日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261124.pdf",
+      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261124.pdf",
       "date": "2026-11-24 08:40"
     },
     {
@@ -325,16 +367,16 @@
     },
     {
       "category": "お金",
-      "source": "金融庁",
-      "title": "その他,令和８年９月に開催された業界団体との意見交換会において、金融庁が提起した主な論点を公表しました。",
-      "link": "https://www.fsa.go.jp/common/ronten/index.html",
-      "date": "2026-11-20 17:00"
+      "source": "日本銀行 統計",
+      "title": "FSBレポ統計の日本分集計結果",
+      "link": "https://www.boj.or.jp/statistics/bis/repo/index.htm",
+      "date": "2026-11-23 23:50"
     },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月20日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261120.pdf",
+      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261120.pdf",
       "date": "2026-11-20 08:40"
     },
     {
@@ -432,7 +474,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月19日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261119.pdf",
+      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261119.pdf",
       "date": "2026-11-19 08:50"
     },
     {
@@ -467,7 +509,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月18日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261118.pdf",
+      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261118.pdf",
       "date": "2026-11-18 08:40"
     },
     {
@@ -495,7 +537,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月17日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261117.pdf",
+      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261117.pdf",
       "date": "2026-11-17 08:40"
     },
     {
@@ -510,7 +552,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "「貸出先別貸出金」（2026年9月）等の公表について",
-      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261117a.htm",
+      "link": "https://www.boj.or.jp/statistics/outline/notice_2026/not261117a.htm",
       "date": "2026-11-16 23:50"
     },
     {
@@ -531,14 +573,14 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月16日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261116.pdf",
+      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261116.pdf",
       "date": "2026-11-16 08:45"
     },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "業態別の日銀当座預金残高（10月）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "https://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
       "date": "2026-11-16 08:00"
     },
     {
@@ -552,7 +594,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "長・短期プライムレート（主要行）の推移",
-      "link": "http://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
+      "link": "https://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
       "date": "2026-11-16 00:00"
     },
     {
