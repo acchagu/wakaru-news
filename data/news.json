@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T08:50:41+00:00",
+  "updated_at": "2026-11-29T17:52:06+00:00",
   "items": [
     {
       "category": "お金",
@@ -40,7 +40,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月27日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261127.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261127.pdf",
       "date": "2026-11-27 08:40"
     },
     {
@@ -142,6 +142,13 @@
       "date": "2026-11-27"
     },
     {
+      "category": "海外",
+      "source": "国連ジュネーブ",
+      "title": "Experts of the Committee against Torture Praise Angola for Training National Police on the Prohibition of Torture, Raise Questions on Allegations of Excessive Use of Force against Protesters and Prison Overcrowding",
+      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/experts-committee-against-torture-praise-angola-training",
+      "date": "2026-11-26 19:22"
+    },
+    {
       "category": "お金",
       "source": "金融庁",
       "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第３回）議事次第について公表しました。",
@@ -156,10 +163,17 @@
       "date": "2026-11-26 17:00"
     },
     {
+      "category": "海外",
+      "source": "国連ジュネーブ",
+      "title": "International Day of Solidarity with the Palestinian People to be Commemorated at the Palais des Nations on 30 November 2026",
+      "link": "https://www.ungeneva.org/en/news-media/press-release/2026/11/international-day-solidarity-palestinian-people-be-commemorated",
+      "date": "2026-11-26 15:45"
+    },
+    {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月26日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261126.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261126.pdf",
       "date": "2026-11-26 08:40"
     },
     {
@@ -174,13 +188,6 @@
       "source": "日本銀行",
       "title": "令和8年度上半期末の日本銀行保有外貨資産の残高",
       "link": "http://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf",
-      "date": "2026-11-26 07:10"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "令和8年度上半期末の日本銀行保有外貨資産の残高",
-      "link": "https://www.boj.or.jp/statistics/boj/other/other_gai/gai2609.pdf",
       "date": "2026-11-26 07:10"
     },
     {
@@ -222,21 +229,28 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "「民間金融機関の資産・負債」の訂正について",
-      "link": "https://www.boj.or.jp/statistics/outline/notice_2026/not261126a.htm",
+      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261126a.htm",
       "date": "2026-11-25 23:50"
     },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
-      "link": "https://www.boj.or.jp/statistics/outline/note/notest32.htm",
+      "link": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
       "date": "2026-11-25 23:50"
+    },
+    {
+      "category": "海外",
+      "source": "国連ジュネーブ",
+      "title": "In Dialogue with Belize, Experts of the Committee against Torture Welcome Efforts to Establish a National Human Rights Institution, Ask about Detentions under the State of Emergency and Prison Conditions",
+      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-du-belize-au-comite-contre-la-torture-les-experts-du",
+      "date": "2026-11-25 18:35"
     },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月25日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261125.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261125.pdf",
       "date": "2026-11-25 08:40"
     },
     {
@@ -244,13 +258,6 @@
       "source": "日本銀行",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx",
-      "date": "2026-11-25 08:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "日本銀行が保有する国債の銘柄別残高",
-      "link": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx",
       "date": "2026-11-25 08:00"
     },
     {
@@ -276,13 +283,6 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "営業毎旬報告（11月20日現在）",
-      "link": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261120.htm",
-      "date": "2026-11-25 01:00"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行",
       "title": "貸出約定平均金利（9月）",
       "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
@@ -298,22 +298,8 @@
     {
       "category": "お金",
       "source": "日本銀行 統計",
-      "title": "貸出約定平均金利（9月）",
-      "link": "https://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
-      "date": "2026-11-24 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "企業向けサービス価格指数（10月）",
-      "link": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2610.pdf",
-      "date": "2026-11-24 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
       "title": "外国為替市況（11月24日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261124.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261124.pdf",
       "date": "2026-11-24 08:40"
     },
     {
@@ -368,15 +354,8 @@
     {
       "category": "お金",
       "source": "日本銀行 統計",
-      "title": "FSBレポ統計の日本分集計結果",
-      "link": "https://www.boj.or.jp/statistics/bis/repo/index.htm",
-      "date": "2026-11-23 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
       "title": "外国為替市況（11月20日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261120.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261120.pdf",
       "date": "2026-11-20 08:40"
     },
     {
@@ -474,7 +453,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月19日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261119.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261119.pdf",
       "date": "2026-11-19 08:50"
     },
     {
@@ -509,7 +488,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月18日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261118.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261118.pdf",
       "date": "2026-11-18 08:40"
     },
     {
@@ -537,7 +516,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月17日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261117.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261117.pdf",
       "date": "2026-11-17 08:40"
     },
     {
@@ -552,7 +531,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "「貸出先別貸出金」（2026年9月）等の公表について",
-      "link": "https://www.boj.or.jp/statistics/outline/notice_2026/not261117a.htm",
+      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261117a.htm",
       "date": "2026-11-16 23:50"
     },
     {
@@ -573,14 +552,14 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月16日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261116.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261116.pdf",
       "date": "2026-11-16 08:45"
     },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "業態別の日銀当座預金残高（10月）",
-      "link": "https://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
+      "link": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
       "date": "2026-11-16 08:00"
     },
     {
@@ -594,7 +573,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "長・短期プライムレート（主要行）の推移",
-      "link": "https://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
+      "link": "http://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
       "date": "2026-11-16 00:00"
     },
     {
@@ -647,13 +626,6 @@
       "date": "2026-11-10 11:42"
     },
     {
-      "category": "海外",
-      "source": "国連ジュネーブ",
-      "title": "Seventh Review Conference of the High Contracting Parties to the Convention on Certain Conventional Weapons (CCW)",
-      "link": "https://www.ungeneva.org/en/news-media/press-release/2026/11/seventh-review-conference-high-contracting-parties-convention",
-      "date": "2026-11-10 09:29"
-    },
-    {
       "category": "国内",
       "source": "総務省統計局",
       "title": "労働力調査（詳細集計）2026年（令和8年）7～9月期平均",
@@ -687,20 +659,6 @@
       "title": "オリヴィア・ディーンがApple Musicアーティスト・オブ・ザ・イヤー2026を受賞",
       "link": "https://www.apple.com/jp/newsroom/2026/11/olivia-dean-is-apple-musics-artist-of-the-year-for-2026/",
       "date": "2026-11-09"
-    },
-    {
-      "category": "海外",
-      "source": "国連ジュネーブ",
-      "title": "Human Rights Committee and Committee on Economic, Social and Cultural Rights Celebrate Sixtieth Anniversaries of their Covenants",
-      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/le-comite-des-droits-economiques-sociaux-et-culturels-et-le",
-      "date": "2026-11-06 19:02"
-    },
-    {
-      "category": "海外",
-      "source": "国連ジュネーブ",
-      "title": "Experts of the Committee on Economic, Social and Cultural Rights Welcome Austria’s Expansion of Housing First Services, Raise Questions on Access to the Labour Market for Asylum Seekers and the Education of Minority Children",
-      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-de-lautriche-au-comite-des-droits-economiques-sociaux-et",
-      "date": "2026-11-06 14:29"
     },
     {
       "category": "ゲーム・IT",
