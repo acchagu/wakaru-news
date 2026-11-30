@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:41:09+00:00",
+  "updated_at": "2026-11-30T22:36:42+00:00",
   "items": [
     {
       "category": "お金",
@@ -14,6 +14,13 @@
       "title": "株式会社プレナスに対する行政処分について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/shouken/20261130/20261130.html",
       "date": "2026-11-30 15:30"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "マイナアプリの脆弱性の公表について",
+      "link": "https://www.digital.go.jp/press/5c7d738f-9613-488e-a545-c0d761a57104",
+      "date": "2026-11-30 10:38"
     },
     {
       "category": "お金",
@@ -63,6 +70,34 @@
       "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
       "link": "http://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
       "date": "2026-11-30 01:05"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "Apple Newsroom",
+      "title": "Apple Podcast、2026年の人気番組を公開、リプレイの提供を開始",
+      "link": "https://www.apple.com/jp/newsroom/2026/11/apple-podcasts-reveals-the-top-shows-of-2026-and-introduces-replay/",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "Apple Newsroom",
+      "title": "Apple Musicの「リプレイ」にデザインが一新されたハイライトリールとオールタイム表示が登場",
+      "link": "https://www.apple.com/jp/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "Apple Newsroom",
+      "title": "Appleのパートナーシップにより、Siri AIの回答でニュースコンテンツへのアクセスを拡充",
+      "link": "https://www.apple.com/jp/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "date": "2026-11-30"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "Apple Newsroom",
+      "title": "Apple、新しい(RED)製品のコレクションを発表",
+      "link": "https://www.apple.com/jp/newsroom/2026/11/apple-unveils-all-new-red-collection-of-products/",
+      "date": "2026-11-30"
     },
     {
       "category": "お金",
@@ -715,34 +750,6 @@
       "title": "Apple、新しいApple TV 4Kを発表",
       "link": "https://www.apple.com/jp/newsroom/2026/10/apple-unveils-the-new-apple-tv-4k/",
       "date": "2026-10-13"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "Apple Newsroom",
-      "title": "Apple、次世代のHomePod miniを発表",
-      "link": "https://www.apple.com/jp/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/",
-      "date": "2026-10-13"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "Apple Newsroom",
-      "title": "スマートホームアクセサリの新しいラインナップ、Apple Home Collectionを発表",
-      "link": "https://www.apple.com/jp/newsroom/2026/10/introducing-apple-home-collection-a-new-lineup-of-smart-home-accessories/",
-      "date": "2026-10-13"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "Apple Newsroom",
-      "title": "Final Cut CameraがiPhone 18 Proの可変絞りに対応",
-      "link": "https://www.apple.com/jp/newsroom/2026/09/final-cut-camera-now-supports-variable-aperture-on-iphone-18-pro/",
-      "date": "2026-09-29"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "Apple Newsroom",
-      "title": "Apple Creator Studioに新たなアップデート",
-      "link": "https://www.apple.com/jp/newsroom/2026/09/new-updates-coming-to-apple-creator-studio/",
-      "date": "2026-09-29"
     }
   ],
   "errors": []
