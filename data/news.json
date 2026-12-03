@@ -1,6 +1,76 @@
 {
-  "updated_at": "2026-12-02T10:54:43+00:00",
+  "updated_at": "2026-12-03T13:26:46+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "その他,令和８年10月に開催された業界団体との意見交換会において、金融庁が提起した主な論点を公表しました。",
+      "link": "https://www.fsa.go.jp/common/ronten/index.html",
+      "date": "2026-12-03 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第４回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261204.html",
+      "date": "2026-12-03 17:00"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "AI・デジタル改革推進専門調査会（第2回）を開催しました",
+      "link": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
+      "date": "2026-12-03 08:59"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月3日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261203.pdf",
+      "date": "2026-12-03 08:40"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "ペットもゲームに？『Pictonico!』に新機能が追加。ゲームパック第3弾も配信開始。",
+      "link": "https://www.nintendo.com/jp/topics/article/1e10618c-0049-4170-bcf3-65ca0d62eba5",
+      "date": "2026-12-03 01:36"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "『ぽこ あ ポケモン エキスパンションパス』第2弾の最新情報を公開。『ぽこ あ ポケモン』無料アップデートも12月9日に配信予定。",
+      "link": "https://www.nintendo.com/jp/topics/article/e65524ea-234a-4fe0-8f22-81a14ffd06c4",
+      "date": "2026-12-03 01:28"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "『ゼノブレイド3 Nintendo Switch 2 Edition』のパッケージ版 / ダウンロード版 / アップグレードパスともに、本日発売。 ※本作の対象年齢は「15歳以上」です。",
+      "link": "https://www.nintendo.com/jp/topics/article/fa513793-1c0d-4c29-8a16-ce416de3c1d2",
+      "date": "2026-12-03 01:27"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "冒険というよりは、モンスターで推し活だ。『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』が、Nintendo Switch 2 / Nintendo Switchで本日発売。",
+      "link": "https://www.nintendo.com/jp/topics/article/15bc11cb-dfbf-47d0-8bb0-e704f3504682",
+      "date": "2026-12-03 01:03"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "日銀当座預金増減要因（12月見込み）",
+      "link": "http://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "date": "2026-12-02 23:50"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "「利率別貸出金」の訂正について",
+      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261203a.htm",
+      "date": "2026-12-02 23:50"
+    },
     {
       "category": "お金",
       "source": "金融庁",
@@ -185,13 +255,6 @@
     },
     {
       "category": "お金",
-      "source": "金融庁",
-      "title": "その他,審判手続のデジタル化について公表しました。",
-      "link": "https://www.fsa.go.jp/policy/kachoukin/05/2026/20261130-01.html",
-      "date": "2026-11-30 10:00"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（11月30日）",
       "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261130.pdf",
@@ -224,13 +287,6 @@
       "title": "学生向けコンテスト「第22回 日銀グランプリ」決勝大会の結果について",
       "link": "http://www.boj.or.jp/about/nichigin_gp/ngp_release/ngp261130.htm",
       "date": "2026-11-30 02:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
-      "link": "http://www.boj.or.jp/about/press/koen_2026/ko261130a.htm",
-      "date": "2026-11-30 01:05"
     },
     {
       "category": "ゲーム・IT",
@@ -436,20 +492,6 @@
       "date": "2026-11-25 01:09"
     },
     {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "営業毎旬報告（11月20日現在）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261120.htm",
-      "date": "2026-11-25 01:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "貸出約定平均金利（9月）",
-      "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2609.pdf",
-      "date": "2026-11-24 23:50"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "【11月24日追加】「ニンテンドー ゲームキューブ Nintendo Classics」に『ウェーブレース ブルーストーム』を追加。",
@@ -534,39 +576,11 @@
       "date": "2026-11-19 20:09"
     },
     {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "『カラオケJOYSOUND for Nintendo Switch』のNintendo Switch 2 向け無料アップデートを本日より配信。本体の内蔵マイクで、別売のマイクがなくてもカラオケが楽しめる。",
-      "link": "https://www.nintendo.com/jp/topics/article/9e9fce02-b4d6-4f31-a6ad-efced93a24d7",
-      "date": "2026-11-19 01:13"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "Nintendo Storeでホリデーキャンペーンを開催中。ダウンロードソフトを手渡しでプレゼントできる「ダウンロード版ギフトセット」も。",
-      "link": "https://www.nintendo.com/jp/topics/article/4a65892c-ff07-4760-aae5-36c23f24b7dd",
-      "date": "2026-11-19 01:02"
-    },
-    {
       "category": "海外",
       "source": "国連ジュネーブ",
       "title": "In Dialogue with the Republic of Moldova, Experts of the Committee against Torture Praise Protection Measures for Ukrainian Refugees, Ask about the Accommodation of Asylum Seekers and Prison Overcrowding",
       "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-de-la-republique-de-moldova-au-comite-contre-la-torture",
       "date": "2026-11-18 18:49"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "「サウンド系 ワークショップ」のお申し込み受付を開始しました。",
-      "link": "https://www.nintendo.co.jp/jobs/recruit/event/sound_workshop.html",
-      "date": "2026-11-18 05:12"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "『スプラトゥーン3』の更新データVer.12.0.0を本日配信。さまざまなアイテムが手に入るゲームニュースも配信中。",
-      "link": "https://www.nintendo.com/jp/topics/article/405b3f79-3dfb-4336-baae-5256a086eb35",
-      "date": "2026-11-18 03:01"
     },
     {
       "category": "ゲーム・IT",
