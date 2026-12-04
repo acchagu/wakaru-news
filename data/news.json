@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T08:38:33+00:00",
+  "updated_at": "2026-12-04T17:59:00+00:00",
   "items": [
     {
       "category": "お金",
@@ -37,11 +37,25 @@
       "date": "2026-12-04 15:00"
     },
     {
+      "category": "海外",
+      "source": "国連ジュネーブ",
+      "title": "Committee against Torture Concludes Eighty-Fifth Session after Adopting Concluding Observations on Reports of Angola, Belize, Norway and the Republic of Moldova",
+      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/12/le-comite-contre-la-torture-acheve-les-travaux-de-sa-85e-session",
+      "date": "2026-12-04 11:46"
+    },
+    {
       "category": "お金",
       "source": "金融庁",
       "title": "「スタートアップ企業向け融資の持続的・安定的な発展に向けた考え方」（案）について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/sonota/20261204/20261204.html",
       "date": "2026-12-04 10:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月4日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261204.pdf",
+      "date": "2026-12-04 08:45"
     },
     {
       "category": "ゲーム・IT",
@@ -91,6 +105,13 @@
       "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第４回）議事次第について公表しました。",
       "link": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261204.html",
       "date": "2026-12-03 17:00"
+    },
+    {
+      "category": "海外",
+      "source": "国連ジュネーブ",
+      "title": "New Permanent Representative of Peru Presents Credentials to the Director-General of the United Nations Office at Geneva",
+      "link": "https://www.ungeneva.org/en/news-media/presentation-of-credentials/2026/12/new-permanent-representative-peru-presents",
+      "date": "2026-12-03 12:35"
     },
     {
       "category": "国内",
@@ -500,13 +521,6 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "外国為替市況（11月25日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261125.pdf",
-      "date": "2026-11-25 08:40"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261120.xlsx",
@@ -602,20 +616,6 @@
       "title": "Committee against Torture Opens Eighty-Fifth Session in Geneva",
       "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/le-comite-contre-la-torture-ouvre-les-travaux-de-sa-85e-session",
       "date": "2026-11-16 11:46"
-    },
-    {
-      "category": "海外",
-      "source": "国連ジュネーブ",
-      "title": "New Permanent Representative of Israel Presents Credentials to the Director-General of the United Nations Office at Geneva",
-      "link": "https://www.ungeneva.org/en/news-media/presentation-of-credentials/2026/11/new-permanent-representative-israel-presents",
-      "date": "2026-11-16 08:48"
-    },
-    {
-      "category": "海外",
-      "source": "国連ジュネーブ",
-      "title": "Committee on Economic, Social and Cultural Rights Concludes Eightieth Session after Adopting Concluding Observations on Reports of Austria, Eswatini, Mexico and Pakistan",
-      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/le-comite-des-droits-economiques-sociaux-et-culturels-acheve-sa",
-      "date": "2026-11-13 17:48"
     },
     {
       "category": "ゲーム・IT",
