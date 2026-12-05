@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-04T17:59:00+00:00",
+  "updated_at": "2026-12-05T00:59:06+00:00",
   "items": [
+    {
+      "category": "海外",
+      "source": "国連ジュネーブ",
+      "title": "Human Rights Council to Hold Special Session on the Rights of Rohingya Muslims in Myanmar on Monday, 7 December 2026",
+      "link": "https://www.ungeneva.org/en/news-media/press-release/2026/12/human-rights-council-hold-special-session-rights-rohingya-muslims",
+      "date": "2026-12-04 19:59"
+    },
     {
       "category": "お金",
       "source": "金融庁",
@@ -35,6 +42,20 @@
       "title": "「金融サービス利用者相談室」における相談等の受付状況等（期間：令和８年７月１日～同年９月30日）について公表しました。",
       "link": "https://www.fsa.go.jp/soudan/2026soudan07-09/2026_07-09.html",
       "date": "2026-12-04 15:00"
+    },
+    {
+      "category": "海外",
+      "source": "国連ジュネーブ",
+      "title": "New Permanent Representative of Japan Presents Credentials to the Director-General of the United Nations Office at Geneva",
+      "link": "https://www.ungeneva.org/en/news-media/presentation-of-credentials/2026/12/new-permanent-representative-japan-presents",
+      "date": "2026-12-04 12:23"
+    },
+    {
+      "category": "海外",
+      "source": "国連ジュネーブ",
+      "title": "Final session of the Working Group on the Strengthening of the Biological Weapons Convention",
+      "link": "https://www.ungeneva.org/en/news-media/press-release/2026/12/final-session-working-group-strengthening-biological-weapons",
+      "date": "2026-12-04 12:00"
     },
     {
       "category": "海外",
@@ -590,32 +611,11 @@
       "date": "2026-11-20"
     },
     {
-      "category": "海外",
-      "source": "国連ジュネーブ",
-      "title": "Experts of the Committee against Torture Commend Norway’s Ban on Conversion Therapy, Raise Questions on the Identification of Torture Survivors in the Asylum Process and the Use of Mechanical Restraints in Psychiatric Institutions",
-      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-de-la-norvege-au-comite-contre-la-torture-les-experts-du",
-      "date": "2026-11-19 20:09"
-    },
-    {
-      "category": "海外",
-      "source": "国連ジュネーブ",
-      "title": "In Dialogue with the Republic of Moldova, Experts of the Committee against Torture Praise Protection Measures for Ukrainian Refugees, Ask about the Accommodation of Asylum Seekers and Prison Overcrowding",
-      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-de-la-republique-de-moldova-au-comite-contre-la-torture",
-      "date": "2026-11-18 18:49"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "Apple Newsroom",
       "title": "2026年のApp Store Awardsのファイナリストを紹介します",
       "link": "https://www.apple.com/jp/newsroom/2026/11/meet-the-2026-app-store-award-finalists/",
       "date": "2026-11-18"
-    },
-    {
-      "category": "海外",
-      "source": "国連ジュネーブ",
-      "title": "Committee against Torture Opens Eighty-Fifth Session in Geneva",
-      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/le-comite-contre-la-torture-ouvre-les-travaux-de-sa-85e-session",
-      "date": "2026-11-16 11:46"
     },
     {
       "category": "ゲーム・IT",
