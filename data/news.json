@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:13:07+00:00",
+  "updated_at": "2026-12-07T21:55:08+00:00",
   "items": [
     {
       "category": "お金",
@@ -14,6 +14,20 @@
       "title": "採用,職員を募集しています。（金融機関のシステムリスクに関する企画業務等に従事する職員）",
       "link": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-15/ginnsyou-15.html",
       "date": "2026-12-07 11:00"
+    },
+    {
+      "category": "海外",
+      "source": "国連ジュネーブ",
+      "title": "THE SECRETARY-GENERAL--REMARKS AT THE HIGH-LEVEL CONFERENCE ON HUMANITY IN WAR",
+      "link": "https://www.ungeneva.org/en/news-media/press-release/2026/12/secretary-general-remarks-high-level-conference-humanity-war",
+      "date": "2026-12-07 10:33"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月7日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261207.pdf",
+      "date": "2026-12-07 08:40"
     },
     {
       "category": "お金",
@@ -346,13 +360,6 @@
       "date": "2026-12-01 07:00"
     },
     {
-      "category": "国内",
-      "source": "デジタル庁",
-      "title": "「国家資格等のオンライン・デジタル化」の現在手続が可能な資格に「管理栄養士」を追加しました",
-      "link": "https://www.digital.go.jp/policies/government-certification",
-      "date": "2026-12-01 06:00"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "「デザイン系 社員懇談会＆ポートフォリオ相談会 アートワーク制作」「デザイン系 Q&Aセミナー ソフトウェア制作」のお申し込み受付を開始しました。",
@@ -526,13 +533,6 @@
       "title": "住民基本台帳人口移動報告 2026年（令和8年）10月分",
       "link": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
       "date": "2026-11-26"
-    },
-    {
-      "category": "海外",
-      "source": "国連ジュネーブ",
-      "title": "In Dialogue with Belize, Experts of the Committee against Torture Welcome Efforts to Establish a National Human Rights Institution, Ask about Detentions under the State of Emergency and Prison Conditions",
-      "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/11/examen-du-belize-au-comite-contre-la-torture-les-experts-du",
-      "date": "2026-11-25 18:35"
     },
     {
       "category": "国内",
