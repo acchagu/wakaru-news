@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-09T05:46:54+00:00",
+  "updated_at": "2026-12-09T21:00:03+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月9日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261209.pdf",
+      "date": "2026-12-09 08:40"
+    },
     {
       "category": "ゲーム・IT",
       "source": "任天堂",
@@ -427,13 +434,6 @@
       "source": "日本銀行",
       "title": "マネタリーベース（11月）",
       "link": "http://www.boj.or.jp/statistics/boj/other/mb/mb.htm",
-      "date": "2026-12-01 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "「民間金融機関の資産・負債」の訂正について",
-      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261202a.htm",
       "date": "2026-12-01 23:50"
     },
     {
