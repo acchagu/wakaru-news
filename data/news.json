@@ -1,6 +1,90 @@
 {
-  "updated_at": "2026-12-09T21:00:03+00:00",
+  "updated_at": "2026-12-10T09:38:38+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "企業会計審議会総会 議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html",
+      "date": "2026-12-10 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html",
+      "date": "2026-12-10 16:30"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html",
+      "date": "2026-12-10 16:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
+      "date": "2026-12-10 16:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "その他,北朝鮮人権侵害問題啓発週間（12月10日～12月16日）について公表しました。",
+      "link": "https://www.fsa.go.jp/common/20251204.html",
+      "date": "2026-12-10 10:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月10日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261210.pdf",
+      "date": "2026-12-10 08:40"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "フェイルの発生状況（11月）",
+      "link": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
+      "date": "2026-12-10 07:30"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "『Pikmin Bloom』の新モード「ひみつの洞窟」をご紹介。",
+      "link": "https://www.nintendo.com/jp/topics/article/5895e68b-4ab1-4811-8c7e-0332b9864e88",
+      "date": "2026-12-10 07:02"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "（論文）金融研究所DPSの掲載について",
+      "link": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
+      "date": "2026-12-10 02:00"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "みんなでわいわい、新感覚ナゾトキ「レイトン」シリーズ最新作『レイトン教授と蒸気の新世界』が、Nintendo Switch 2 / Nintendo Switchで本日発売。",
+      "link": "https://www.nintendo.com/jp/topics/article/8460fc6a-8d5a-4b51-a323-0bb4ccd5b641",
+      "date": "2026-12-10 01:03"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "「進撃の巨人」の物語を最初から最後まで描く、シリーズ集大成。『進撃の巨人３』がNintendo Switch 2 で本日発売。 ※本作の対象年齢は「17歳以上」です。",
+      "link": "https://www.nintendo.com/jp/topics/article/19a71e80-b98b-43c2-bdb5-98828a09d4f4",
+      "date": "2026-12-10 01:02"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "企業物価指数（11月）",
+      "link": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "date": "2026-12-09 23:50"
+    },
     {
       "category": "お金",
       "source": "日本銀行 統計",
@@ -21,6 +105,34 @@
       "title": "マネーストック（11月）",
       "link": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
       "date": "2026-12-08 23:50"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "金融審議会「保険制度ワーキング・グループ」（第３回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html",
+      "date": "2026-12-08 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "国際関係,バーゼル銀行監督委員会によるプレス・リリースについて公表しました。",
+      "link": "https://www.fsa.go.jp/inter/bis/20261208/20261208.html",
+      "date": "2026-12-08 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "その他,「海外における再保険キャプティブ制度に関する調査」報告書について公表しました。",
+      "link": "https://www.fsa.go.jp/common/about/research/20261208/20261208.html",
+      "date": "2026-12-08 16:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261208.html",
+      "date": "2026-12-08 15:00"
     },
     {
       "category": "お金",
@@ -116,6 +228,13 @@
     {
       "category": "お金",
       "source": "金融庁",
+      "title": "「株式市場構造の在り方に関する有識者会議」（第１回）議事要旨について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/gijiyoushi/261113.html",
+      "date": "2026-12-07 18:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
       "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」について公表しました。",
       "link": "https://www.fsa.go.jp/inter/bis/20261207/20261207.html",
       "date": "2026-12-07 17:00"
@@ -206,41 +325,6 @@
       "ai_explanation": "【何があった？】\n世界中の人権（人間が生まれながらに持っている、人間らしく幸せに生きる権利）を守るために話し合う国際組織が、2026年12月7日に臨時の特別会議を開くことを決めました。\nミャンマーという国に暮らす少数派の人々「ロヒンギャ」の権利が侵害されていないかを話し合うためです。\n\n【たとえると？】\n「キン肉マン」でたとえます。\n宇宙全体の超人たちのルールや平和を管理する「宇宙超人委員会」が、ある特定の地域でひどい扱いを受けている超人たちの権利を守るため、普段の予定にはなかった「臨時の緊急会議」を開いて対策を話し合おうとしている状況です。\n\n【つまり？】\n世界の国々が集まる組織が、ミャンマーのロヒンギャという人々が置かれている状況を放っておけない重大な問題だと判断し、特別に集まってどう対応するかを話し合うということです。\n\n【ワイに関係ある？】\nほぼない\n理由：遠い外国の特定地域の人権問題に関する国際会議の話であり、日本に住む私たちの毎日の暮らしや仕事に直接すぐ影響が出ることは基本的にないためです。"
     },
     {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "監査法人及び公認会計士の懲戒処分等について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261204-1/20261204.html",
-      "date": "2026-12-04 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "監査法人やまぶきに対する課徴金納付命令に係る審判手続開始の決定について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261204-2/20261204.html",
-      "date": "2026-12-04 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "後見制度支援預貯金・後見制度支援信託の導入状況調査の結果について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261204/20261204.html",
-      "date": "2026-12-04 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "金融審議会「保険制度ワーキング・グループ」（第２回）議事録について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijiroku/20261030.html",
-      "date": "2026-12-04 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "「金融サービス利用者相談室」における相談等の受付状況等（期間：令和８年７月１日～同年９月30日）について公表しました。",
-      "link": "https://www.fsa.go.jp/soudan/2026soudan07-09/2026_07-09.html",
-      "date": "2026-12-04 15:00"
-    },
-    {
       "category": "海外",
       "source": "国連ジュネーブ",
       "title": "New Permanent Representative of Japan Presents Credentials to the Director-General of the United Nations Office at Geneva",
@@ -260,13 +344,6 @@
       "title": "Committee against Torture Concludes Eighty-Fifth Session after Adopting Concluding Observations on Reports of Angola, Belize, Norway and the Republic of Moldova",
       "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/12/le-comite-contre-la-torture-acheve-les-travaux-de-sa-85e-session",
       "date": "2026-12-04 11:46"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "「スタートアップ企業向け融資の持続的・安定的な発展に向けた考え方」（案）について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261204/20261204.html",
-      "date": "2026-12-04 10:00"
     },
     {
       "category": "お金",
@@ -309,20 +386,6 @@
       "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
       "link": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
       "date": "2026-12-03 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "その他,令和８年10月に開催された業界団体との意見交換会において、金融庁が提起した主な論点を公表しました。",
-      "link": "https://www.fsa.go.jp/common/ronten/index.html",
-      "date": "2026-12-03 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」（第４回）議事次第について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/singi_kinyu/seityousikin_wg/gijishidai/20261204.html",
-      "date": "2026-12-03 17:00"
     },
     {
       "category": "海外",
@@ -449,27 +512,6 @@
       "title": "債券市場サーベイ（2026年11月調査）",
       "link": "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
       "date": "2026-12-01 07:00"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "「デザイン系 社員懇談会＆ポートフォリオ相談会 アートワーク制作」「デザイン系 Q&Aセミナー ソフトウェア制作」のお申し込み受付を開始しました。",
-      "link": "https://www.nintendo.co.jp/jobs/recruit/event/index.html",
-      "date": "2026-12-01 05:24"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "【記者会見】植田総裁（名古屋、11月30日分）",
-      "link": "http://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf",
-      "date": "2026-12-01 05:10"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "日銀当座預金増減要因と金融調節（11月実績）",
-      "link": "http://www.boj.or.jp/statistics/boj/fm/juqf/juqf11.xlsx",
-      "date": "2026-12-01 04:00"
     },
     {
       "category": "国内",
