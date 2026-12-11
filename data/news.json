@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-10T09:38:38+00:00",
+  "updated_at": "2026-12-11T03:29:04+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "その他,2027年版EDINETタクソノミについて公表しました。",
+      "link": "https://www.fsa.go.jp/search/20261211.html",
+      "date": "2026-12-11 10:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
+      "link": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
+      "date": "2026-12-11 02:00"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "『Pokémon LEGENDS Z-A』で、色違いのゼルネアスとイベルタルをプレゼント。ランクバトル「Z-A Battle Club」や『Nintendo Music』などの最新情報もご紹介。",
+      "link": "https://www.nintendo.com/jp/topics/article/ca66cb98-a7da-4203-8813-3b0c3e3eb5c9",
+      "date": "2026-12-11 01:03"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "ニンテンドーeショップ新作ソフト情報 12/11（金）号。",
+      "link": "https://www.nintendo.com/jp/topics/article/8ec7d79c-8a41-40c6-80c2-d5c32812916e",
+      "date": "2026-12-11 01:02"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "「貸出約定平均金利の推移」における一部系列の更新取止めについて",
+      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261211a.pdf",
+      "date": "2026-12-10 23:50"
+    },
     {
       "category": "お金",
       "source": "金融庁",
@@ -231,20 +266,6 @@
       "title": "「株式市場構造の在り方に関する有識者会議」（第１回）議事要旨について公表しました。",
       "link": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/gijiyoushi/261113.html",
       "date": "2026-12-07 18:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」について公表しました。",
-      "link": "https://www.fsa.go.jp/inter/bis/20261207/20261207.html",
-      "date": "2026-12-07 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "採用,職員を募集しています。（金融機関のシステムリスクに関する企画業務等に従事する職員）",
-      "link": "https://www.fsa.go.jp/common/recruit/r8/ginnsyou-15/ginnsyou-15.html",
-      "date": "2026-12-07 11:00"
     },
     {
       "category": "海外",
@@ -498,20 +519,6 @@
       "title": "マネタリーベース（11月）",
       "link": "http://www.boj.or.jp/statistics/boj/other/mb/mb.htm",
       "date": "2026-12-01 23:50"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "Nintendo Switch 2 ソフト『星のカービィ ワールドビヨンド』の発売日が、2027年3月4日（木）に決定。2ndトレーラーを公開しました。 謎の少女「セレシア」と出会ったカービィが、ポップスターを救う冒険に旅立ちます。",
-      "link": "https://www.nintendo.com/jp/games/switch2/aamqa/index.html",
-      "date": "2026-12-01 14:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "債券市場サーベイ（2026年11月調査）",
-      "link": "http://www.boj.or.jp/paym/bond/bond_list/bond2611.pdf",
-      "date": "2026-12-01 07:00"
     },
     {
       "category": "国内",
