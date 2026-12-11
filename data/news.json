@@ -1,12 +1,61 @@
 {
-  "updated_at": "2026-12-11T03:29:04+00:00",
+  "updated_at": "2026-12-11T20:54:28+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
+      "date": "2026-12-11 15:00"
+    },
     {
       "category": "お金",
       "source": "金融庁",
       "title": "その他,2027年版EDINETタクソノミについて公表しました。",
       "link": "https://www.fsa.go.jp/search/20261211.html",
       "date": "2026-12-11 10:00"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "月の涙は、唯一人のために流れる。マルチプレイアクション『The Duskbloods』の発売日が2027年3月18日に決定。特別本体やamiiboもご紹介。 ※本作の対象年齢は「17歳以上」です。",
+      "link": "https://www.nintendo.com/jp/topics/article/b9d4c45d-0bb6-4fe8-b5b2-af40195958a5",
+      "date": "2026-12-11 09:05"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月11日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261211.pdf",
+      "date": "2026-12-11 08:40"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "【終了】令和8年度「病院情報システム等の刷新に向けた協議会」の構成員の追加募集（分科会C）を開始しました",
+      "link": "https://www.digital.go.jp/news/19b45883-978f-4424-929a-ee8fa5bc20e6",
+      "date": "2026-12-11 06:00"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "JPHACKS 2026において、デジタル大臣奨励賞を交付しました",
+      "link": "https://www.digital.go.jp/policies/digital_human_resources/award/20261115",
+      "date": "2026-12-11 06:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "通貨及び金融の調節に関する報告書",
+      "link": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "date": "2026-12-11 05:00"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "ニュースリリース「『The Duskbloods』特別デザインの「Nintendo Switch 2 （日本語・国内専用） The Duskbloods Limited Edition」を2027年3月18日に発売」を公開しました。",
+      "link": "https://www.nintendo.co.jp/corporate/release/2026/261211.html",
+      "date": "2026-12-11 05:00"
     },
     {
       "category": "お金",
@@ -28,6 +77,13 @@
       "title": "ニンテンドーeショップ新作ソフト情報 12/11（金）号。",
       "link": "https://www.nintendo.com/jp/topics/article/8ec7d79c-8a41-40c6-80c2-d5c32812916e",
       "date": "2026-12-11 01:02"
+    },
+    {
+      "category": "国内",
+      "source": "総務省統計局",
+      "title": "ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい（PDF：125KB）",
+      "link": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf",
+      "date": "2026-12-11"
     },
     {
       "category": "お金",
@@ -261,13 +317,6 @@
       "date": "2026-12-07 18:43"
     },
     {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "「株式市場構造の在り方に関する有識者会議」（第１回）議事要旨について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/kabushikishijoukouzou/gijiyoushi/261113.html",
-      "date": "2026-12-07 18:00"
-    },
-    {
       "category": "海外",
       "source": "国連ジュネーブ",
       "title": "THE SECRETARY-GENERAL--REMARKS AT THE HIGH-LEVEL CONFERENCE ON HUMANITY IN WAR",
@@ -431,27 +480,6 @@
     },
     {
       "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "『ぽこ あ ポケモン エキスパンションパス』第2弾の最新情報を公開。『ぽこ あ ポケモン』無料アップデートも12月9日に配信予定。",
-      "link": "https://www.nintendo.com/jp/topics/article/e65524ea-234a-4fe0-8f22-81a14ffd06c4",
-      "date": "2026-12-03 01:28"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "『ゼノブレイド3 Nintendo Switch 2 Edition』のパッケージ版 / ダウンロード版 / アップグレードパスともに、本日発売。 ※本作の対象年齢は「15歳以上」です。",
-      "link": "https://www.nintendo.com/jp/topics/article/fa513793-1c0d-4c29-8a16-ce416de3c1d2",
-      "date": "2026-12-03 01:27"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "冒険というよりは、モンスターで推し活だ。『ドラゴンクエストモンスターズ４ 枯れ木の国のビアンカ・フローラ』が、Nintendo Switch 2 / Nintendo Switchで本日発売。",
-      "link": "https://www.nintendo.com/jp/topics/article/15bc11cb-dfbf-47d0-8bb0-e704f3504682",
-      "date": "2026-12-03 01:03"
-    },
-    {
-      "category": "ゲーム・IT",
       "source": "Apple Newsroom",
       "title": "Apple、2026年のApp Store Awardsの受賞作を発表",
       "link": "https://www.apple.com/jp/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
@@ -473,13 +501,6 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "外国為替市況（12月2日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261202.pdf",
-      "date": "2026-12-02 08:40"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
@@ -493,13 +514,6 @@
       "date": "2026-12-02 08:00"
     },
     {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "『星のカービィ ワールドビヨンド』を2027年3月4日に発売。カービィデザインのJoy-Con 2 も同日発売。",
-      "link": "https://www.nintendo.com/jp/topics/article/3ec8a6a9-24c5-400d-b280-27c3a92770d6",
-      "date": "2026-12-02 01:02"
-    },
-    {
       "category": "お金",
       "source": "日本銀行",
       "title": "営業毎旬報告（11月30日現在）",
@@ -511,13 +525,6 @@
       "source": "日本銀行",
       "title": "貸出約定平均金利（10月）",
       "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
-      "date": "2026-12-01 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "マネタリーベース（11月）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/mb/mb.htm",
       "date": "2026-12-01 23:50"
     },
     {
@@ -644,13 +651,6 @@
       "source": "総務省統計局",
       "title": "統計Today No.212 サービス産業動態統計調査のこれまでとこれから～サービス産業の変化を、より早く、より的確に捉えるために～（PDF：812KB）",
       "link": "https://www.stat.go.jp/info/today/pdf/212.pdf",
-      "date": "2026-11-20"
-    },
-    {
-      "category": "国内",
-      "source": "総務省統計局",
-      "title": "消費者物価指数（全国－2026年（令和8年）10月分）（2025年基準）",
-      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
       "date": "2026-11-20"
     },
     {
