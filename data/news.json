@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-13T17:44:23+00:00",
+  "updated_at": "2026-12-14T07:55:19+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "営業毎旬報告（12月10日現在）",
+      "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "date": "2026-12-14 01:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "短観（12月）＜概要、要旨＞",
+      "link": "http://www.boj.or.jp/statistics/tk/tankan12a.htm",
+      "date": "2026-12-13 23:50"
+    },
     {
       "category": "お金",
       "source": "金融庁",
@@ -494,13 +508,6 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "「利率別貸出金」の訂正について",
-      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261203a.htm",
-      "date": "2026-12-02 23:50"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261130.xlsx",
@@ -512,20 +519,6 @@
       "title": "日本銀行が受入れている担保の残高（11月末）",
       "link": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx",
       "date": "2026-12-02 08:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "営業毎旬報告（11月30日現在）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261130.htm",
-      "date": "2026-12-02 01:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "貸出約定平均金利（10月）",
-      "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2610.pdf",
-      "date": "2026-12-01 23:50"
     },
     {
       "category": "国内",
