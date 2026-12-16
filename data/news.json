@@ -1,6 +1,104 @@
 {
-  "updated_at": "2026-12-15T05:09:15+00:00",
+  "updated_at": "2026-12-16T01:13:06+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "長・短期プライムレート（主要行）の推移",
+      "link": "http://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
+      "date": "2026-12-16 00:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「令和８年度金融庁政策評価実施計画」の策定について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/20261215/20261215.html",
+      "date": "2026-12-15 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
+      "link": "https://www.fsa.go.jp/news/r8/hoken/20261215/20261215.html",
+      "date": "2026-12-15 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "金融審議会「成長企業への資金供給の在り方等に関するワーキング・グループ」報告について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215.html",
+      "date": "2026-12-15 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "金融審議会「保険制度ワーキング・グループ」報告について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/singi_kinyu/tosin/20261215-2.html",
+      "date": "2026-12-15 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/bis/20261215/20261215.html",
+      "date": "2026-12-15 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "国際関係,金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/fsf/20261215/20261215.html",
+      "date": "2026-12-15 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "地域銀行の令和８年９月期決算の概要について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261215/20261215.html",
+      "date": "2026-12-15 15:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "主要行等の令和８年９月期決算の概要について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261215-1/20261215.html",
+      "date": "2026-12-15 15:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月15日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261215.pdf",
+      "date": "2026-12-15 08:40"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
+      "link": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
+      "date": "2026-12-15 08:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」の公表について",
+      "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
+      "date": "2026-12-15 08:00"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "第4回 日EUデジタルパートナーシップ閣僚級会合の結果",
+      "link": "https://www.digital.go.jp/news/d37c295a-17eb-4ca9-87dd-6f0ee87146ae",
+      "date": "2026-12-15 06:00"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "三角デジタル監が2026年OECD閣僚理事会に出席しました",
+      "link": "https://www.digital.go.jp/news/1261eec6-7ea5-4e5f-8935-b867a49d3d52",
+      "date": "2026-12-15 06:00"
+    },
     {
       "category": "ゲーム・IT",
       "source": "任天堂",
@@ -28,6 +126,13 @@
       "title": "短観（12月）＜調査全容＞",
       "link": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
       "date": "2026-12-14 23:50"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第７回）議事録について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/gijiroku/20261118.html",
+      "date": "2026-12-14 17:00"
     },
     {
       "category": "お金",
@@ -91,13 +196,6 @@
       "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
       "date": "2026-12-11 15:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "その他,2027年版EDINETタクソノミについて公表しました。",
-      "link": "https://www.fsa.go.jp/search/20261211.html",
-      "date": "2026-12-11 10:00"
     },
     {
       "category": "ゲーム・IT",
@@ -171,41 +269,6 @@
     },
     {
       "category": "お金",
-      "source": "金融庁",
-      "title": "企業会計審議会総会 議事次第について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html",
-      "date": "2026-12-10 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html",
-      "date": "2026-12-10 16:30"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html",
-      "date": "2026-12-10 16:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
-      "date": "2026-12-10 16:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "その他,北朝鮮人権侵害問題啓発週間（12月10日～12月16日）について公表しました。",
-      "link": "https://www.fsa.go.jp/common/20251204.html",
-      "date": "2026-12-10 10:00"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（12月10日）",
       "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261210.pdf",
@@ -273,27 +336,6 @@
       "title": "マネーストック（11月）",
       "link": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
       "date": "2026-12-08 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "金融審議会「保険制度ワーキング・グループ」（第３回）議事次第について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html",
-      "date": "2026-12-08 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "国際関係,バーゼル銀行監督委員会によるプレス・リリースについて公表しました。",
-      "link": "https://www.fsa.go.jp/inter/bis/20261208/20261208.html",
-      "date": "2026-12-08 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "その他,「海外における再保険キャプティブ制度に関する調査」報告書について公表しました。",
-      "link": "https://www.fsa.go.jp/common/about/research/20261208/20261208.html",
-      "date": "2026-12-08 16:00"
     },
     {
       "category": "お金",
@@ -450,13 +492,6 @@
       "date": "2026-12-06 23:50"
     },
     {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "オペレーション（11月）",
-      "link": "http://www.boj.or.jp/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
-      "date": "2026-12-06 23:50"
-    },
-    {
       "category": "海外",
       "source": "国連ジュネーブ",
       "title": "Human Rights Council to Hold Special Session on the Rights of Rohingya Muslims in Myanmar on Monday, 7 December 2026",
@@ -526,13 +561,6 @@
       "title": "Apple、2026年のApp Store Awardsの受賞作を発表",
       "link": "https://www.apple.com/jp/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
       "date": "2026-12-03"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "日銀当座預金増減要因（12月見込み）",
-      "link": "http://www.boj.or.jp/statistics/boj/fm/juqp/juqp2612.xlsx",
-      "date": "2026-12-02 23:50"
     },
     {
       "category": "国内",
