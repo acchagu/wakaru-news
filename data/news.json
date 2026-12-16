@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-16T12:25:57+00:00",
+  "updated_at": "2026-12-16T21:45:08+00:00",
   "items": [
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "「Hello! Pikmin 04 汽車」を公開しました。",
+      "link": "https://www.nintendo.com/jp/character/pikmin/hello-pikmin/index.html",
+      "date": "2026-12-16 14:01"
+    },
     {
       "category": "お金",
       "source": "日本銀行 統計",
@@ -11,13 +18,6 @@
     {
       "category": "お金",
       "source": "日本銀行",
-      "title": "業態別の日銀当座預金残高（11月）",
-      "link": "https://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
-      "date": "2026-12-16 08:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
       "title": "業態別の日銀当座預金残高（11月）",
       "link": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
       "date": "2026-12-16 08:00"
@@ -33,14 +33,14 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
-      "link": "https://www.boj.or.jp/about/release_2026/rel261216a.htm",
+      "link": "http://www.boj.or.jp/about/release_2026/rel261216a.htm",
       "date": "2026-12-16 05:05"
     },
     {
       "category": "お金",
       "source": "日本銀行",
       "title": "本店見学案内担当者の募集について",
-      "link": "https://www.boj.or.jp/about/recruit/rec261216a.htm",
+      "link": "http://www.boj.or.jp/about/recruit/rec261216a.htm",
       "date": "2026-12-16 02:00"
     },
     {
@@ -138,14 +138,14 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
-      "link": "https://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
+      "link": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
       "date": "2026-12-15 08:00"
     },
     {
       "category": "お金",
       "source": "日本銀行",
       "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」の公表について",
-      "link": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
+      "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
       "date": "2026-12-15 08:00"
     },
     {
@@ -187,13 +187,6 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "短観（12月）＜調査全容＞",
-      "link": "https://www.boj.or.jp/statistics/tk/tankan12b.htm",
-      "date": "2026-12-14 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "短観（12月）＜調査全容＞",
       "link": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
       "date": "2026-12-14 23:50"
     },
@@ -222,26 +215,12 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "日本銀行が保有する国債の銘柄別残高",
-      "link": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "date": "2026-12-14 08:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "日本銀行が保有する国債の銘柄別残高",
       "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "date": "2026-12-14 08:00"
     },
     {
       "category": "お金",
       "source": "日本銀行",
-      "title": "営業毎旬報告（12月10日現在）",
-      "link": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
-      "date": "2026-12-14 01:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
       "title": "営業毎旬報告（12月10日現在）",
       "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "date": "2026-12-14 01:00"
@@ -271,13 +250,6 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "短観（12月）＜概要、要旨＞",
-      "link": "https://www.boj.or.jp/statistics/tk/tankan12a.htm",
-      "date": "2026-12-13 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "短観（12月）＜概要、要旨＞",
       "link": "http://www.boj.or.jp/statistics/tk/tankan12a.htm",
       "date": "2026-12-13 23:50"
     },
@@ -306,7 +278,7 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "通貨及び金融の調節に関する報告書",
-      "link": "https://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
+      "link": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
       "date": "2026-12-11 05:00"
     },
     {
@@ -320,7 +292,7 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」",
-      "link": "https://www.boj.or.jp/research/brp/rer/rerb261211.htm",
+      "link": "http://www.boj.or.jp/research/brp/rer/rerb261211.htm",
       "date": "2026-12-11 02:00"
     },
     {
@@ -362,13 +334,6 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "フェイルの発生状況（11月）",
-      "link": "https://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
-      "date": "2026-12-10 07:30"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "フェイルの発生状況（11月）",
       "link": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
       "date": "2026-12-10 07:30"
     },
@@ -383,7 +348,7 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "（論文）金融研究所DPSの掲載について",
-      "link": "https://www.boj.or.jp/research/imes/dps/dps261210.htm",
+      "link": "http://www.boj.or.jp/research/imes/dps/dps261210.htm",
       "date": "2026-12-10 02:00"
     },
     {
@@ -403,13 +368,6 @@
     {
       "category": "お金",
       "source": "日本銀行",
-      "title": "企業物価指数（11月）",
-      "link": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "date": "2026-12-09 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
       "title": "企業物価指数（11月）",
       "link": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
       "date": "2026-12-09 23:50"
@@ -432,13 +390,6 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "マネーストック（11月）",
-      "link": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
-      "date": "2026-12-08 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "マネーストック（11月）",
       "link": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
       "date": "2026-12-08 23:50"
     },
@@ -453,7 +404,7 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
-      "link": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
+      "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
       "date": "2026-12-08 08:00"
     },
     {
@@ -474,7 +425,7 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "日本銀行やその役職員の関与を装った不審な連絡・勧誘・ウェブサイト・SNSアカウントなどにご注意ください",
-      "link": "https://www.boj.or.jp/about/organization/notice/index.htm",
+      "link": "http://www.boj.or.jp/about/organization/notice/index.htm",
       "date": "2026-12-08 01:00"
     },
     {
@@ -516,13 +467,6 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "貸出・預金動向（11月）",
-      "link": "https://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
-      "date": "2026-12-07 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "貸出・預金動向（11月）",
       "link": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
       "date": "2026-12-07 23:50"
     },
@@ -558,14 +502,14 @@
       "category": "お金",
       "source": "日本銀行",
       "title": "バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」の公表について",
-      "link": "https://www.boj.or.jp/finsys/intlact_fs/kisei/kis261207a.htm",
+      "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261207a.htm",
       "date": "2026-12-07 08:00"
     },
     {
       "category": "お金",
       "source": "日本銀行",
       "title": "コール市場残高（11月）",
-      "link": "https://www.boj.or.jp/statistics/market/short/call/call.xlsx",
+      "link": "http://www.boj.or.jp/statistics/market/short/call/call.xlsx",
       "date": "2026-12-07 06:00"
     },
     {
@@ -624,13 +568,6 @@
       "title": "クリスマスプレゼントや、お子さまへのプレゼントにおすすめの「マイマリオ」のグッズをご紹介。",
       "link": "https://www.nintendo.com/jp/topics/article/06e0adde-4d46-498d-b155-ff5b0f97a869",
       "date": "2026-12-04 01:05"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "Nintendo Switch 2 で新たな狩猟の世界へ。『モンスターハンターワイルズ』が本日発売。 ※本作の対象年齢は「15歳以上」です。",
-      "link": "https://www.nintendo.com/jp/topics/article/b62a634b-97db-47ca-af94-5dd83b650bcb",
-      "date": "2026-12-04 01:04"
     },
     {
       "category": "海外",
