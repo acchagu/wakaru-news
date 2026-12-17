@@ -1,6 +1,56 @@
 {
-  "updated_at": "2026-12-16T21:45:08+00:00",
+  "updated_at": "2026-12-17T02:26:07+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。",
+      "link": "https://www.fsa.go.jp/access/index.html",
+      "date": "2026-12-17 10:30",
+      "ai_explanation": "【何があった？】\nお金に関するルールを決めたり銀行などを見守ったりする国の役所（金融庁）が、自分たちの活動などを分かりやすく伝える月刊のお便り（広報誌）の最新号を発行しました。\n\n【たとえると？】\n「ポケットモンスター」でたとえます。\nポケモンリーグ本部が、街のトレーナーや一般の人に向けて、リーグが今どんな取り組みをしているかをまとめた情報冊子「月刊ポケモンリーグ通信」の最新号を配り始めたような状況です。\n\n【つまり？】\nお金の見守り役である国の機関が、自分たちの活動やお金に関する情報をまとめた定期的なお知らせ冊子を新しく出した、ということです。\n\n【ワイに関係ある？】\n「ほぼない」\n理由：役所が定期的に出している情報冊子の発行のお知らせであり、読まなくても普段の生活にすぐ影響が出るものではないためです。"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「AI等の健全な利活用の推進に関する研究会」（第２回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261216.html",
+      "date": "2026-12-17 10:00"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "年末年始はダンドリ検定。『ピクミン4 Nintendo Switch 2 Edition + だれでもチャレンジ! ダンドリ検定』では、12月18日から1月11日まで、ダンドリ検定を特別開催。",
+      "link": "https://www.nintendo.com/jp/topics/article/41626bd2-e5ab-4515-a8cf-60aec8a97d2e",
+      "date": "2026-12-17 01:03"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第1回）",
+      "link": "https://www.nintendo.com/jp/topics/article/52a25000-66fb-4f4b-b3e2-7a9686ed64e4",
+      "date": "2026-12-17 01:02"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
+      "link": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "date": "2026-12-17 00:59"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "資金循環統計（速報）（2026年第3四半期）",
+      "link": "http://www.boj.or.jp/statistics/sj/sj.htm",
+      "date": "2026-12-16 23:50"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "国際関係,金融安定理事会による「2026年ノンバンク金融仲介に係るグローバル・モニタリングレポート」について公表しました。",
+      "link": "https://www.fsa.go.jp/inter/fsf/20261216/20261216.html",
+      "date": "2026-12-16 17:00"
+    },
     {
       "category": "ゲーム・IT",
       "source": "任天堂",
@@ -192,20 +242,6 @@
     },
     {
       "category": "お金",
-      "source": "金融庁",
-      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第７回）議事録について公表しました。",
-      "link": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/gijiroku/20261118.html",
-      "date": "2026-12-14 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月４日）：金融庁",
-      "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20261204-1.html",
-      "date": "2026-12-14 11:00"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（12月14日）",
       "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
@@ -252,13 +288,6 @@
       "title": "短観（12月）＜概要、要旨＞",
       "link": "http://www.boj.or.jp/statistics/tk/tankan12a.htm",
       "date": "2026-12-13 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
-      "date": "2026-12-11 15:00"
     },
     {
       "category": "ゲーム・IT",
@@ -493,24 +522,10 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "外国為替市況（12月7日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261207.pdf",
-      "date": "2026-12-07 08:40"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行",
       "title": "バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」の公表について",
       "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261207a.htm",
       "date": "2026-12-07 08:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "コール市場残高（11月）",
-      "link": "http://www.boj.or.jp/statistics/market/short/call/call.xlsx",
-      "date": "2026-12-07 06:00"
     },
     {
       "category": "ゲーム・IT",
@@ -554,20 +569,6 @@
       "title": "Committee against Torture Concludes Eighty-Fifth Session after Adopting Concluding Observations on Reports of Angola, Belize, Norway and the Republic of Moldova",
       "link": "https://www.ungeneva.org/en/news-media/meeting-summary/2026/12/le-comite-contre-la-torture-acheve-les-travaux-de-sa-85e-session",
       "date": "2026-12-04 11:46"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "クリスマスプレゼントにおすすめ。Nintendo Switch 2 / Nintendo Switchソフト【2026年版】",
-      "link": "https://www.nintendo.com/jp/topics/article/a712f84a-8623-4393-8a73-831d6695a9c4",
-      "date": "2026-12-04 01:06"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "クリスマスプレゼントや、お子さまへのプレゼントにおすすめの「マイマリオ」のグッズをご紹介。",
-      "link": "https://www.nintendo.com/jp/topics/article/06e0adde-4d46-498d-b155-ff5b0f97a869",
-      "date": "2026-12-04 01:05"
     },
     {
       "category": "海外",
