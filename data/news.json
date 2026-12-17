@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:51:21+00:00",
+  "updated_at": "2026-12-17T16:36:06+00:00",
   "items": [
     {
       "category": "お金",
@@ -57,6 +57,13 @@
       "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
       "link": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
       "date": "2026-12-17 00:59"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "Apple Newsroom",
+      "title": "Apple TV、2026年MLSカップを生中継でお届け",
+      "link": "https://www.apple.com/jp/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
+      "date": "2026-12-17"
     },
     {
       "category": "お金",
@@ -744,13 +751,6 @@
       "title": "Apple、M6を搭載した新しいiMacを発表",
       "link": "https://www.apple.com/jp/newsroom/2026/10/apple-unveils-new-imac-with-m6/",
       "date": "2026-10-27"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "Apple Newsroom",
-      "title": "Siri AI、日本語で提供開始",
-      "link": "https://www.apple.com/jp/newsroom/2026/10/siri-ai-is-available-today-in-more-languages/",
-      "date": "2026-10-26"
     }
   ],
   "errors": []
