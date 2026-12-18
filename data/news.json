@@ -1,6 +1,41 @@
 {
-  "updated_at": "2026-12-17T21:14:29+00:00",
+  "updated_at": "2026-12-18T00:38:50+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "総裁記者会見ライブ配信（12月18日15時30分予定）",
+      "link": "http://www.boj.or.jp/about/release/sousailive.htm",
+      "date": "2026-12-18 00:30"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "報告省令レート（1月分）",
+      "link": "http://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
+      "date": "2026-12-18 00:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
+      "link": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
+      "date": "2026-12-18 00:00"
+    },
+    {
+      "category": "国内",
+      "source": "総務省統計局",
+      "title": "消費者物価指数（全国－2026年（令和8年）11月分）（2025年基準）",
+      "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html",
+      "date": "2026-12-18"
+    },
+    {
+      "category": "国内",
+      "source": "総務省統計局",
+      "title": "小売物価統計調査 主要品目の都市別小売価格（2026年11月分）",
+      "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
+      "date": "2026-12-18"
+    },
     {
       "category": "お金",
       "source": "金融庁",
@@ -20,7 +55,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（12月17日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261217.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261217.pdf",
       "date": "2026-12-17 08:45"
     },
     {
@@ -74,13 +109,6 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "資金循環統計（速報）（2026年第3四半期）",
-      "link": "https://www.boj.or.jp/statistics/sj/sj.htm",
-      "date": "2026-12-16 23:50"
-    },
-    {
-      "category": "お金",
       "source": "金融庁",
       "title": "国際関係,金融安定理事会による「2026年ノンバンク金融仲介に係るグローバル・モニタリングレポート」について公表しました。",
       "link": "https://www.fsa.go.jp/inter/fsf/20261216/20261216.html",
@@ -97,7 +125,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（12月16日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261216.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261216.pdf",
       "date": "2026-12-16 08:50"
     },
     {
@@ -105,13 +133,6 @@
       "source": "日本銀行",
       "title": "業態別の日銀当座預金残高（11月）",
       "link": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
-      "date": "2026-12-16 08:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "業態別の日銀当座預金残高（11月）",
-      "link": "https://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
       "date": "2026-12-16 08:00"
     },
     {
@@ -146,7 +167,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "長・短期プライムレート（主要行）の推移",
-      "link": "https://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
+      "link": "http://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
       "date": "2026-12-16 00:00"
     },
     {
@@ -223,7 +244,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（12月15日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261215.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261215.pdf",
       "date": "2026-12-15 08:40"
     },
     {
@@ -285,15 +306,8 @@
     {
       "category": "お金",
       "source": "日本銀行 統計",
-      "title": "短観（12月）＜調査全容＞",
-      "link": "https://www.boj.or.jp/statistics/tk/tankan12b.htm",
-      "date": "2026-12-14 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
       "title": "外国為替市況（12月14日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
       "date": "2026-12-14 08:40"
     },
     {
@@ -305,23 +319,9 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "日本銀行が保有する国債の銘柄別残高",
-      "link": "https://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "date": "2026-12-14 08:00"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行",
       "title": "営業毎旬報告（12月10日現在）",
       "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
-      "date": "2026-12-14 01:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "営業毎旬報告（12月10日現在）",
-      "link": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "date": "2026-12-14 01:00"
     },
     {
@@ -353,13 +353,6 @@
       "date": "2026-12-13 23:50"
     },
     {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "短観（12月）＜概要、要旨＞",
-      "link": "https://www.boj.or.jp/statistics/tk/tankan12a.htm",
-      "date": "2026-12-13 23:50"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "月の涙は、唯一人のために流れる。マルチプレイアクション『The Duskbloods』の発売日が2027年3月18日に決定。特別本体やamiiboもご紹介。 ※本作の対象年齢は「17歳以上」です。",
@@ -370,7 +363,7 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（12月11日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261211.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261211.pdf",
       "date": "2026-12-11 08:40"
     },
     {
@@ -419,14 +412,14 @@
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "「貸出約定平均金利の推移」における一部系列の更新取止めについて",
-      "link": "https://www.boj.or.jp/statistics/outline/notice_2026/not261211a.pdf",
+      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261211a.pdf",
       "date": "2026-12-10 23:50"
     },
     {
       "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（12月10日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261210.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261210.pdf",
       "date": "2026-12-10 08:40"
     },
     {
@@ -434,13 +427,6 @@
       "source": "日本銀行",
       "title": "フェイルの発生状況（11月）",
       "link": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
-      "date": "2026-12-10 07:30"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "フェイルの発生状況（11月）",
-      "link": "https://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
       "date": "2026-12-10 07:30"
     },
     {
@@ -481,15 +467,8 @@
     {
       "category": "お金",
       "source": "日本銀行 統計",
-      "title": "企業物価指数（11月）",
-      "link": "https://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "date": "2026-12-09 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
       "title": "外国為替市況（12月9日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261209.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261209.pdf",
       "date": "2026-12-09 08:40"
     },
     {
@@ -509,23 +488,9 @@
     {
       "category": "お金",
       "source": "日本銀行 統計",
-      "title": "マネーストック（11月）",
-      "link": "https://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
-      "date": "2026-12-08 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
       "title": "外国為替市況（12月8日）",
-      "link": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261208.pdf",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261208.pdf",
       "date": "2026-12-08 08:40"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "バーゼル銀行監督委員会によるプレス・リリースの公表について",
-      "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261208a.htm",
-      "date": "2026-12-08 08:00"
     },
     {
       "category": "ゲーム・IT",
@@ -540,13 +505,6 @@
       "title": "「Nintendo Music 2026 〜今年の振り返り〜」を公開中。『Nintendo Music』で2026年に配信したゲームソフトをまとめてご紹介。",
       "link": "https://www.nintendo.com/jp/topics/article/dccf6b83-9531-4ec0-a647-ec73e906f14b",
       "date": "2026-12-08 01:23"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "日本銀行やその役職員の関与を装った不審な連絡・勧誘・ウェブサイト・SNSアカウントなどにご注意ください",
-      "link": "http://www.boj.or.jp/about/organization/notice/index.htm",
-      "date": "2026-12-08 01:00"
     },
     {
       "category": "国内",
@@ -585,16 +543,9 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行",
-      "title": "貸出・預金動向（11月）",
-      "link": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
-      "date": "2026-12-07 23:50"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行 統計",
       "title": "貸出・預金動向（11月）",
-      "link": "https://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
+      "link": "http://www.boj.or.jp/statistics/dl/depo/kashi/kasi2611.pdf",
       "date": "2026-12-07 23:50"
     },
     {
@@ -743,20 +694,6 @@
       "source": "総務省統計局",
       "title": "人口推計（2026年（令和8年）11月報）",
       "link": "https://www.stat.go.jp/data/jinsui/new.html",
-      "date": "2026-11-20"
-    },
-    {
-      "category": "国内",
-      "source": "総務省統計局",
-      "title": "第76回日本統計年鑑",
-      "link": "https://www.stat.go.jp/data/nenkan/index1.html",
-      "date": "2026-11-20"
-    },
-    {
-      "category": "国内",
-      "source": "総務省統計局",
-      "title": "「統計調査ニュース」（統計局発行の広報紙）令和8年11月号",
-      "link": "https://www.stat.go.jp/info/t-news/index.html",
       "date": "2026-11-20"
     },
     {
