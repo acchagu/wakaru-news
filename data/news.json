@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-20T00:58:38+00:00",
+  "updated_at": "2026-12-20T06:20:52+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/singi_kinyu/disclosure_wg/shiryou/20261221.html",
+      "date": "2026-12-18 19:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "その他,「諸外国のプライベートデットの実態に関する調査」報告書について公表しました。",
+      "link": "https://www.fsa.go.jp/common/about/research/20261218-2/20261218.html",
+      "date": "2026-12-18 18:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「デジタル・分散型金融への対応のあり方等に関する研究会」（第４回）議事次第について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/digital_2026/shiryo/20261218.html",
+      "date": "2026-12-18 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "その他,「ウェルスマネジメントサービスの提供に向けた環境整備に関する調査」報告書について公表しました。",
+      "link": "https://www.fsa.go.jp/common/about/research/20261218/20261218.html",
+      "date": "2026-12-18 16:30"
+    },
     {
       "category": "お金",
       "source": "日本銀行 統計",
@@ -277,20 +305,6 @@
       "title": "New Permanent Representative of Ghana Presents Credentials to the Director-General of the United Nations Office at Geneva",
       "link": "https://www.ungeneva.org/en/news-media/presentation-of-credentials/2026/12/new-permanent-representative-ghana-presents",
       "date": "2026-12-15 16:10"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "地域銀行の令和８年９月期決算の概要について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261215/20261215.html",
-      "date": "2026-12-15 15:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "主要行等の令和８年９月期決算の概要について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261215-1/20261215.html",
-      "date": "2026-12-15 15:00"
     },
     {
       "category": "お金",
