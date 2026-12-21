@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-21T02:06:35+00:00",
+  "updated_at": "2026-12-21T08:55:46+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月21日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261221.pdf",
+      "date": "2026-12-21 08:40"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
+      "link": "http://www.boj.or.jp/about/recruit/rec261221a.htm",
+      "date": "2026-12-21 06:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "【記者会見】植田総裁（12月18日分）",
+      "link": "http://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+      "date": "2026-12-21 05:10"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "（金研ニュースレター）Economics of Payments XV conference",
+      "link": "http://www.boj.or.jp/about/release_2026/rel261221a.htm",
+      "date": "2026-12-21 04:00"
+    },
     {
       "category": "お金",
       "source": "日本銀行",
@@ -14,6 +42,20 @@
       "title": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割",
       "link": "http://www.boj.or.jp/research/imes/dps/dps261221a.htm",
       "date": "2026-12-21 02:00"
+    },
+    {
+      "category": "国内",
+      "source": "総務省統計局",
+      "title": "人口推計（2026年（令和8年）12月報）",
+      "link": "https://www.stat.go.jp/data/jinsui/new.html",
+      "date": "2026-12-21"
+    },
+    {
+      "category": "国内",
+      "source": "総務省統計局",
+      "title": "「統計調査ニュース」（統計局発行の広報紙）令和8年12月号",
+      "link": "https://www.stat.go.jp/info/t-news/index.html",
+      "date": "2026-12-21"
     },
     {
       "category": "国内",
@@ -81,13 +123,6 @@
       "link": "https://www.digital.go.jp/policies/electronic_invoice",
       "date": "2026-12-18 06:00",
       "ai_explanation": "【何があった？】\n企業同士がインターネット上で請求書をやり取りする際の「共通のデータ形式のルール（JP PINT）」が最新版に更新され、公表されました。\n（※JP PINT＝デジタル庁などが定めている、日本の電子請求書の標準規格のこと）\n\n【たとえると？】\nポケモン\n異なる地方のトレーナー同士でも問題なくポケモンを通信交換できるように、博士たちが「通信交換システムの共通ルール」を最新版にアップデートしたような状況です。\n\n【つまり？】\n会社ごとに使っている請求書ソフトが違っていても、請求書のデータがズレたり壊れたりせず正しく届くようにするための「全国共通の設計図」が新しくなった、ということです。\n\n【ワイに関係ある？】\nほぼない\n企業の経理担当者やITシステムを開発する人向けの話なので、一般の個人の日常生活に直接影響することはありません。"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "金融市場調節方針の変更について",
-      "link": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-      "date": "2026-12-18 03:40"
     },
     {
       "category": "お金",
@@ -194,13 +229,6 @@
       "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第1回）",
       "link": "https://www.nintendo.com/jp/topics/article/52a25000-66fb-4f4b-b3e2-7a9686ed64e4",
       "date": "2026-12-17 01:02"
-    },
-    {
-      "category": "国内",
-      "source": "デジタル庁",
-      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
-      "link": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
-      "date": "2026-12-17 00:59"
     },
     {
       "category": "ゲーム・IT",
@@ -421,7 +449,7 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "title": "短観（12月）＜概要、要旨＞",
       "link": "http://www.boj.or.jp/statistics/tk/tankan12a.htm",
       "date": "2026-12-13 23:50"
@@ -439,13 +467,6 @@
       "title": "外国為替市況（12月11日）",
       "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261211.pdf",
       "date": "2026-12-11 08:40"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "通貨及び金融の調節に関する報告書",
-      "link": "http://www.boj.or.jp/mopo/diet/d_report_2026/semi2612a.pdf",
-      "date": "2026-12-11 05:00"
     },
     {
       "category": "ゲーム・IT",
@@ -530,13 +551,6 @@
       "title": "外国為替市況（12月9日）",
       "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261209.pdf",
       "date": "2026-12-09 08:40"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "マネーストック（11月）",
-      "link": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
-      "date": "2026-12-08 23:50"
     },
     {
       "category": "国内",
@@ -685,20 +699,6 @@
       "title": "消費者物価指数（東京都区部－2026年（令和8年）11月分中旬速報値）（2025年基準）",
       "link": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html",
       "date": "2026-11-27"
-    },
-    {
-      "category": "国内",
-      "source": "総務省統計局",
-      "title": "小売物価統計調査 主要品目の東京都区部小売価格及び全国統一価格品目の価格（2026年11月分）",
-      "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
-      "date": "2026-11-27"
-    },
-    {
-      "category": "国内",
-      "source": "総務省統計局",
-      "title": "住民基本台帳人口移動報告 2026年（令和8年）10月分",
-      "link": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
-      "date": "2026-11-26"
     },
     {
       "category": "ゲーム・IT",
