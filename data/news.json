@@ -1,6 +1,48 @@
 {
-  "updated_at": "2026-12-22T01:26:23+00:00",
+  "updated_at": "2026-12-22T08:54:49+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月22日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261222.pdf",
+      "date": "2026-12-22 08:40"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "date": "2026-12-22 08:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "日本銀行政策委員会月報（令和8年11月号）",
+      "link": "http://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2611.htm",
+      "date": "2026-12-22 07:30"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "日・ベルギーICT及びデジタル改革分野専門家会合を開催しました",
+      "link": "https://www.digital.go.jp/press/bf8d46fd-0fe7-4604-8822-b6fa1e101e28",
+      "date": "2026-12-22 06:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "消費者物価のコア指標",
+      "link": "http://www.boj.or.jp/research/research_data/cpi/index.htm",
+      "date": "2026-12-22 05:00"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第2回）",
+      "link": "https://www.nintendo.com/jp/topics/article/b9883556-911d-4859-b695-3bbcad7d6aed",
+      "date": "2026-12-22 01:02"
+    },
     {
       "category": "お金",
       "source": "日本銀行",
@@ -288,13 +330,6 @@
       "date": "2026-12-16 05:05"
     },
     {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "本店見学案内担当者の募集について",
-      "link": "http://www.boj.or.jp/about/recruit/rec261216a.htm",
-      "date": "2026-12-16 02:00"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "「メトロイド ラヴェナス Direct」を2027年1月7日23時から配信。Nintendo Switch 2 / Nintendo Switchで遊べる2D「メトロイド」シリーズもご紹介。",
@@ -372,20 +407,6 @@
       "date": "2026-12-15 08:40"
     },
     {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "金融安定理事会による市中協議文書「国債市場におけるノンバンクのレバレッジ取引戦略：金融安定モニタリングのための指標」の公表について",
-      "link": "http://www.boj.or.jp/intl_finance/meeting/group/gro261215a.htm",
-      "date": "2026-12-15 08:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "バーゼル銀行監督委員会による市中協議文書「『健全な流動性リスク管理及びその監督のための諸原則』の的を絞った改訂」の公表について",
-      "link": "http://www.boj.or.jp/finsys/intlact_fs/kisei/kis261215a.htm",
-      "date": "2026-12-15 08:00"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "【12月15日追加】「ファミリーコンピュータ＆スーパーファミコン＆ゲームボーイ Nintendo Classics」に追加タイトルを配信開始。",
@@ -408,7 +429,7 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "title": "短観（12月）＜調査全容＞",
       "link": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
       "date": "2026-12-14 23:50"
@@ -422,7 +443,7 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "title": "日本銀行が保有する国債の銘柄別残高",
       "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "date": "2026-12-14 08:00"
@@ -519,13 +540,6 @@
       "date": "2026-12-10 08:40"
     },
     {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "フェイルの発生状況（11月）",
-      "link": "http://www.boj.or.jp/statistics/set/bffail/sjgb2611.pdf",
-      "date": "2026-12-10 07:30"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "『Pikmin Bloom』の新モード「ひみつの洞窟」をご紹介。",
@@ -538,20 +552,6 @@
       "title": "みんなでわいわい、新感覚ナゾトキ「レイトン」シリーズ最新作『レイトン教授と蒸気の新世界』が、Nintendo Switch 2 / Nintendo Switchで本日発売。",
       "link": "https://www.nintendo.com/jp/topics/article/8460fc6a-8d5a-4b51-a323-0bb4ccd5b641",
       "date": "2026-12-10 01:03"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "「進撃の巨人」の物語を最初から最後まで描く、シリーズ集大成。『進撃の巨人３』がNintendo Switch 2 で本日発売。 ※本作の対象年齢は「17歳以上」です。",
-      "link": "https://www.nintendo.com/jp/topics/article/19a71e80-b98b-43c2-bdb5-98828a09d4f4",
-      "date": "2026-12-10 01:02"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "企業物価指数（11月）",
-      "link": "http://www.boj.or.jp/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "date": "2026-12-09 23:50"
     },
     {
       "category": "国内",
