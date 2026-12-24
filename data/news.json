@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-24T03:15:21+00:00",
+  "updated_at": "2026-12-24T10:32:18+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月24日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261224.pdf",
+      "date": "2026-12-24 08:40"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "ニュースリリース「当社持分法適用関連会社PUX株式会社の連結子会社化について」を公開しました。",
+      "link": "https://www.nintendo.co.jp/corporate/release/2026/261224.html",
+      "date": "2026-12-24 08:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "「債券市場参加者会合」第25回議事要旨等（2026年12月7、8日）",
+      "link": "http://www.boj.or.jp/paym/bond/mbond_list/mbond261224.pdf",
+      "date": "2026-12-24 07:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "DLT連携サンドボックスの取組み状況～中銀マネーのオンチェーン対応に向けた論点整理と検討状況～",
+      "link": "http://www.boj.or.jp/paym/digital/dig261224a1.pdf",
+      "date": "2026-12-24 06:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "事務局説明資料（2）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "link": "http://www.boj.or.jp/paym/digital/dig261224a.pdf",
+      "date": "2026-12-24 06:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "事務局説明資料（1）（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "link": "http://www.boj.or.jp/paym/digital/dig261224b.pdf",
+      "date": "2026-12-24 06:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "（日銀レビュー）進化する決済システムと中央銀行の役割",
+      "link": "http://www.boj.or.jp/research/wps_rev/rev_2026/rev26j15.htm",
+      "date": "2026-12-24 06:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
+      "link": "http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
+      "date": "2026-12-24 03:47"
+    },
     {
       "category": "ゲーム・IT",
       "source": "任天堂",
@@ -21,6 +77,20 @@
       "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
       "link": "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
       "date": "2026-12-24 01:00"
+    },
+    {
+      "category": "国内",
+      "source": "総務省統計局",
+      "title": "住民基本台帳人口移動報告 2026年（令和8年）11月分",
+      "link": "https://www.stat.go.jp/data/idou/sokuhou/tsuki/index.html",
+      "date": "2026-12-24"
+    },
+    {
+      "category": "国内",
+      "source": "総務省統計局",
+      "title": "統計Today No.213 実質消費のパラドックス ～ 統計数値から読み解く消費の実態 ～（PDF：655KB）",
+      "link": "https://www.stat.go.jp/info/today/pdf/213.pdf",
+      "date": "2026-12-24"
     },
     {
       "category": "お金",
@@ -227,13 +297,6 @@
       "date": "2026-12-21 02:00"
     },
     {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "（論文）金融研究所DPS：グローバル・バリュー・チェーンにおける供給ショックとインフレ圧力：ネットワーク中心性の役割",
-      "link": "http://www.boj.or.jp/research/imes/dps/dps261221a.htm",
-      "date": "2026-12-21 02:00"
-    },
-    {
       "category": "国内",
       "source": "総務省統計局",
       "title": "人口推計（2026年（令和8年）12月報）",
@@ -256,7 +319,7 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "title": "FSBレポ統計の日本分集計結果",
       "link": "http://www.boj.or.jp/statistics/bis/repo/index.htm",
       "date": "2026-12-20 23:50"
@@ -278,21 +341,6 @@
       "ai_explanation": "【何があった？】\n12月18日時点での、日本のお金（円）と外国のお金（アメリカのドルなど）を交換するときのバランス（値段）がどう動いたかという記録・報告です。外国為替市況（がいこくかわせしきょう）とは、国同士のお金を両替するときの最新の状況のことです。\n\n【たとえると？】\n「ポケモン」\n旅の途中で立ち寄るフレンドリィショップで、道具を買い取る時や買う時の価格バランスが毎日少しずつ変わる世界を想像してください。このニュースは「12月18日現在の、道具とお金の交換レートはこうなっています」と掲示板に貼り出されたような状況です。\n\n【つまり？】\n日本のお金の価値が外国のお金に対して強くなったのか、あるいは弱くなったのかという、その日の力関係の記録です。\n\n【ワイに関係ある？】\n少しある\n為替（両替の値段）の動きは、将来的に輸入食品やガソリンなどの身近なものの値段に影響しますが、この見出しだけでは円が高くなったのか安くなったのかまでは分からないためです。"
     },
     {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "総裁記者会見（12月18日）動画の配信開始",
-      "link": "http://www.boj.or.jp/about/release/sousaidouga.htm",
-      "date": "2026-12-18 07:50",
-      "ai_explanation": "【何があった？】\n組織のトップである「総裁（そうさい：代表者の役職名）」が12月18日に行った記者会見の映像が、一般向けにインターネットなどで見られるように配信が始まりました。\n\n【たとえると？】\n「ポケットモンスター」でたとえます。\n各地のジムやトレーナーを束ねるポケモンリーグのチャンピオン（組織の責任者）が、今後の運営方針などを語った公式発表の様子が、後から誰でも見られるようにモニターや通信機能で公開されたような状況です。\n\n【つまり？】\n組織のリーダーが公式に何を話し、記者からの質問にどう答えたのかを、誰でも直接動画で確認できるようになったということです。\n\n【ワイに関係ある？】\n「少しある」\nこの「総裁」が日本銀行（国のお金を管理する銀行）や政党など社会に大きく関わる組織のトップである場合、そこで話された方針が巡り巡って物価や暮らしに影響することがあります。"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
-      "link": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-      "date": "2026-12-18 02:53"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "年末年始にみんなで遊べるおすすめタイトルをピックアップ。",
@@ -305,20 +353,6 @@
       "title": "ニンテンドーeショップ新作ソフト情報 12/18（金）号。",
       "link": "https://www.nintendo.com/jp/topics/article/e250b7a8-8b54-425a-ab2c-b1f7f15b71af",
       "date": "2026-12-18 01:01"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "報告省令レート（1月分）",
-      "link": "http://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
-      "date": "2026-12-18 00:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
-      "link": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
-      "date": "2026-12-18 00:00"
     },
     {
       "category": "国内",
@@ -475,13 +509,6 @@
       "date": "2026-12-14 08:40"
     },
     {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "日本銀行が保有する国債の銘柄別残高",
-      "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "date": "2026-12-14 08:00"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "Apple Newsroom",
       "title": "Apple、27.3のソフトウェアアップデートによりSiri AIを強化し、さらに便利に",
@@ -607,20 +634,6 @@
       "title": "Apple、2026年のApp Store Awardsの受賞作を発表",
       "link": "https://www.apple.com/jp/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/",
       "date": "2026-12-03"
-    },
-    {
-      "category": "国内",
-      "source": "総務省統計局",
-      "title": "令和7年国勢調査 小地域集計（人口等基本集計に関する集計）結果",
-      "link": "https://www.stat.go.jp/data/kokusei/2025/kekka.html",
-      "date": "2026-12-01"
-    },
-    {
-      "category": "国内",
-      "source": "総務省統計局",
-      "title": "労働力調査（基本集計）2026年（令和8年）10月分",
-      "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
-      "date": "2026-12-01"
     },
     {
       "category": "海外",
