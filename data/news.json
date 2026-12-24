@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-23T22:57:21+00:00",
+  "updated_at": "2026-12-24T03:15:21+00:00",
   "items": [
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "好きなキャラクターのアイコンを作ってみませんか？ これまで配布したアイコンパーツが日替わりで再登場。",
+      "link": "https://www.nintendo.com/jp/topics/article/9412dc37-7c9c-4608-89fe-c6c583b731c2",
+      "date": "2026-12-24 01:06"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第3回）",
+      "link": "https://www.nintendo.com/jp/topics/article/65ab8a0b-83f5-4c5e-b4bf-486c030a7ba5",
+      "date": "2026-12-24 01:03"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
+      "link": "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
+      "date": "2026-12-24 01:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "企業向けサービス価格指数（11月）",
+      "link": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2611.pdf",
+      "date": "2026-12-23 23:50"
+    },
     {
       "category": "お金",
       "source": "金融庁",
@@ -321,13 +349,6 @@
       "date": "2026-12-17 08:45"
     },
     {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "実質輸出入の動向",
-      "link": "http://www.boj.or.jp/research/research_data/reri/index.htm",
-      "date": "2026-12-17 07:00"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "『Nintendo Today!』が新しくなりました。",
@@ -357,7 +378,7 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "title": "資金循環統計（速報）（2026年第3四半期）",
       "link": "http://www.boj.or.jp/statistics/sj/sj.htm",
       "date": "2026-12-16 23:50"
@@ -461,13 +482,6 @@
       "date": "2026-12-14 08:00"
     },
     {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "営業毎旬報告（12月10日現在）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261210.htm",
-      "date": "2026-12-14 01:00"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "Apple Newsroom",
       "title": "Apple、27.3のソフトウェアアップデートによりSiri AIを強化し、さらに便利に",
@@ -494,13 +508,6 @@
       "title": "月の涙は、唯一人のために流れる。マルチプレイアクション『The Duskbloods』の発売日が2027年3月18日に決定。特別本体やamiiboもご紹介。 ※本作の対象年齢は「17歳以上」です。",
       "link": "https://www.nintendo.com/jp/topics/article/b9d4c45d-0bb6-4fe8-b5b2-af40195958a5",
       "date": "2026-12-11 09:05"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "ニュースリリース「『The Duskbloods』特別デザインの「Nintendo Switch 2 （日本語・国内専用） The Duskbloods Limited Edition」を2027年3月18日に発売」を公開しました。",
-      "link": "https://www.nintendo.co.jp/corporate/release/2026/261211.html",
-      "date": "2026-12-11 05:00"
     },
     {
       "category": "国内",
