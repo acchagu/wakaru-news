@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-25T03:07:42+00:00",
+  "updated_at": "2026-12-25T10:34:36+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "その他,「金融庁の１年（2025事務年度版）」について公表しました。",
+      "link": "https://www.fsa.go.jp/common/paper/2025/index.html",
+      "date": "2026-12-25 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "ファンドモニタリング調査（第３回）の結果概要について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/shouken/20261225/20261225.html",
+      "date": "2026-12-25 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「店頭FX業者の決済リスク管理強化に向けた規制導入」に係る規制の政策評価（RIA）について公表しました。",
+      "link": "https://www.fsa.go.jp/seisaku/r8ria.html#r8_02",
+      "date": "2026-12-25 16:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「地域の資金循環検討会」（第２回）資料の掲載について公表しました。",
+      "link": "https://www.fsa.go.jp/singi/shikin_junkan/index.html#c02_20261209",
+      "date": "2026-12-25 16:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "G-SIB及びD-SIBの資本賦課水準の変更について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261225.html",
+      "date": "2026-12-25 15:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261225-2/20261225.html",
+      "date": "2026-12-25 15:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "その他,令和８年度第２次補正予算（案）について公表しました。",
+      "link": "https://www.fsa.go.jp/common/budget/yosan/8youkyuu-5.html",
+      "date": "2026-12-25 14:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "令和９年度予算、機構・定員（案）について公表しました。",
+      "link": "https://www.fsa.go.jp/common/budget/yosan/9youkyuu-4.html",
+      "date": "2026-12-25 14:00"
+    },
     {
       "category": "お金",
       "source": "金融庁",
@@ -9,11 +65,95 @@
       "date": "2026-12-25 11:30"
     },
     {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "暗号安全確保およびPQC移行に向けたタスクフォース（PQC TF）を開催しました",
+      "link": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d",
+      "date": "2026-12-25 09:05"
+    },
+    {
       "category": "お金",
-      "source": "金融庁",
-      "title": "その他,障害者である職員の任免状況（令和８年６月１日現在）について公表しました。",
-      "link": "https://www.fsa.go.jp/common/about/sonota/shougai_joukyou.html",
-      "date": "2026-12-25 10:00"
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月25日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261225.pdf",
+      "date": "2026-12-25 08:40"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "長期国債買入れ（利回り・価格入札方式）の四半期予定（2027年1～3月）",
+      "link": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "date": "2026-12-25 08:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "統計データの公表・掲載予定（2027年1月～12月）",
+      "link": "http://www.boj.or.jp/statistics/outline/tkohyos.xlsx",
+      "date": "2026-12-25 07:30"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "国債市場の流動性指標（11月）",
+      "link": "http://www.boj.or.jp/paym/bond/ryudo.pdf",
+      "date": "2026-12-25 07:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "（論文）企業物価指数・2025年基準改定の最終案",
+      "link": "http://www.boj.or.jp/research/brp/ron_2026/ron261225a.htm",
+      "date": "2026-12-25 05:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "【対談】曹洞宗僧侶 藤田一照氏 vs 氷見野良三副総裁（広報誌「にちぎん」No.88 2026年冬号）",
+      "link": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-5.htm",
+      "date": "2026-12-25 05:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "【地域の底力】北海道函館市（広報誌「にちぎん」No.88 2026年冬号）",
+      "link": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-4.htm",
+      "date": "2026-12-25 05:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "【インタビュー】特殊メイクアップアーティスト、株式会社メイクアップディメンションズ代表取締役 江川悦子氏（広報誌「にちぎん」No.88 2026年冬号）",
+      "link": "http://www.boj.or.jp/about/koho_nichigin/backnumber/88-3.htm",
+      "date": "2026-12-25 05:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "広報誌「にちぎん」（2026年冬号掲載）",
+      "link": "http://www.boj.or.jp/about/koho_nichigin/index.htm",
+      "date": "2026-12-25 05:00"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
+      "link": "https://www.digital.go.jp/press/20261225_01",
+      "date": "2026-12-25 04:47"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "ガバメントAI 源内におけるAIエージェント等の利用状況を公表します",
+      "link": "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442",
+      "date": "2026-12-25 04:27"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "教育DXサービスマップ（セキュリティ）に掲載する製品・サービスを募集します",
+      "link": "https://www.digital.go.jp/policies/education/servicemap-security",
+      "date": "2026-12-25 03:58"
     },
     {
       "category": "ゲーム・IT",
@@ -39,6 +179,13 @@
     {
       "category": "国内",
       "source": "総務省統計局",
+      "title": "統計Today No.214 我が国の重要技術を支える研究開発の実態を探る～ 2026年科学技術研究調査結果から ～（PDF：807KB）",
+      "link": "https://www.stat.go.jp/info/today/pdf/214.pdf",
+      "date": "2026-12-25"
+    },
+    {
+      "category": "国内",
+      "source": "総務省統計局",
       "title": "労働力調査（基本集計）2026年（令和8年）11月分",
       "link": "https://www.stat.go.jp/data/roudou/sokuhou/tsuki/index.html",
       "date": "2026-12-25"
@@ -56,20 +203,6 @@
       "title": "小売物価統計調査 主要品目の東京都区部小売価格及び全国統一価格品目の価格（2026年12月分）",
       "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
       "date": "2026-12-25"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "「モニタリング実務上の考え方と視点」について公表しました。",
-      "link": "https://www.fsa.go.jp/common/about/kaikaku/monitoring/index.html",
-      "date": "2026-12-24 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "国際関係,証券監督者国際機構（IOSCO）による「耐量子計算機暗号への移行に関する声明」について公表しました。",
-      "link": "https://www.fsa.go.jp/inter/ios/20261224/20261224.html",
-      "date": "2026-12-24 13:30"
     },
     {
       "category": "お金",
@@ -172,38 +305,10 @@
     },
     {
       "category": "お金",
-      "source": "金融庁",
-      "title": "「監査基準の改訂に関する意見書」について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html",
-      "date": "2026-12-23 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "「サステナビリティ情報の保証業務に関する基準、品質管理に関する基準及び倫理・独立性に関する基準の設定に係る意見書」について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261223-4/20261223-4.html",
-      "date": "2026-12-23 17:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "適格機関投資家等特例業務届出者（合同会社メロンアセットアドバイザーズ及び合同会社ライチアセットアドバイザーズ）に対する行政処分について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/shouken/20261223/20261223.html",
-      "date": "2026-12-23 15:30"
-    },
-    {
-      "category": "お金",
       "source": "日本銀行 統計",
       "title": "外国為替市況（12月23日）",
       "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261223.pdf",
       "date": "2026-12-23 08:40"
-    },
-    {
-      "category": "国内",
-      "source": "デジタル庁",
-      "title": "標準準拠システム運用経費に係る令和9年度分の国庫補助事業の予算（案）について、財務大臣と大臣折衝を行いました",
-      "link": "https://www.digital.go.jp/press/5088fb83-1496-4325-9565-df6401ad566f",
-      "date": "2026-12-23 05:44"
     },
     {
       "category": "お金",
@@ -276,13 +381,6 @@
       "date": "2026-12-22 07:30"
     },
     {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "消費者物価のコア指標",
-      "link": "http://www.boj.or.jp/research/research_data/cpi/index.htm",
-      "date": "2026-12-22 05:00"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第2回）",
@@ -291,7 +389,7 @@
     },
     {
       "category": "お金",
-      "source": "日本銀行",
+      "source": "日本銀行 統計",
       "title": "営業毎旬報告（12月20日現在）",
       "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "date": "2026-12-22 01:00",
@@ -303,34 +401,6 @@
       "title": "外国為替市況（12月21日）",
       "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261221.pdf",
       "date": "2026-12-21 08:40"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "金融経済調査および統計作成事務に関する「短期リサーチスタッフ」の募集について",
-      "link": "http://www.boj.or.jp/about/recruit/rec261221a.htm",
-      "date": "2026-12-21 06:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "【記者会見】植田総裁（12月18日分）",
-      "link": "http://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
-      "date": "2026-12-21 05:10"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "（金研ニュースレター）Economics of Payments XV conference",
-      "link": "http://www.boj.or.jp/about/release_2026/rel261221a.htm",
-      "date": "2026-12-21 04:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "（論文）金融研究所DPS：金融・財政の連関と意図せざる均衡",
-      "link": "http://www.boj.or.jp/research/imes/dps/dps261221b.htm",
-      "date": "2026-12-21 02:00"
     },
     {
       "category": "国内",
@@ -488,13 +558,6 @@
       "date": "2026-12-15 16:10"
     },
     {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "外国為替市況（12月15日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261215.pdf",
-      "date": "2026-12-15 08:40"
-    },
-    {
       "category": "国内",
       "source": "総務省統計局",
       "title": "2026年（令和8年）科学技術研究調査結果",
@@ -507,20 +570,6 @@
       "title": "「ビジネスパーソン向け統計データ利活用セミナー」の受講者募集中！",
       "link": "https://www.stat.go.jp/rikatsuyou/training/index.html#business",
       "date": "2026-12-15"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "短観（12月）＜調査全容＞",
-      "link": "http://www.boj.or.jp/statistics/tk/tankan12b.htm",
-      "date": "2026-12-14 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "外国為替市況（12月14日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
-      "date": "2026-12-14 08:40"
     },
     {
       "category": "ゲーム・IT",
@@ -542,13 +591,6 @@
       "title": "再設計されたAppleのヘルスケアアプリが利用可能に",
       "link": "https://www.apple.com/jp/newsroom/2026/12/the-redesigned-apple-health-app-is-now-available/",
       "date": "2026-12-14"
-    },
-    {
-      "category": "国内",
-      "source": "総務省統計局",
-      "title": "ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい（PDF：125KB）",
-      "link": "https://www.stat.go.jp/info/guide/public/houdou/pdf/ho261211.pdf",
-      "date": "2026-12-11"
     },
     {
       "category": "ゲーム・IT",
