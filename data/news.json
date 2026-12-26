@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-26T10:00:09+00:00",
+  "updated_at": "2026-12-26T16:26:09+00:00",
   "items": [
+    {
+      "category": "ゲーム・IT",
+      "source": "Apple Newsroom",
+      "title": "Appleが日本のお正月を祝う初売りを開催、店舗ではユニークな体験も",
+      "link": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/",
+      "date": "2026-12-26"
+    },
     {
       "category": "お金",
       "source": "金融庁",
@@ -745,13 +752,6 @@
       "source": "Apple Newsroom",
       "title": "Apple Creator Studioにパワフルな新しいAI機能と、さらに多くのクリエイティブツールが登場",
       "link": "https://www.apple.com/jp/newsroom/2026/10/apple-creator-studio-adds-powerful-new-ai-features-and-even-more-creative-tools/",
-      "date": "2026-10-27"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "Apple Newsroom",
-      "title": "Apple、M6を搭載した新しいiMacを発表",
-      "link": "https://www.apple.com/jp/newsroom/2026/10/apple-unveils-new-imac-with-m6/",
       "date": "2026-10-27"
     }
   ],
