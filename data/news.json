@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-27T19:48:17+00:00",
+  "updated_at": "2026-12-27T23:54:50+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "金融政策決定会合における主な意見（12月17、18日開催分）",
+      "link": "http://www.boj.or.jp/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "date": "2026-12-27 23:50"
+    },
     {
       "category": "ゲーム・IT",
       "source": "Apple Newsroom",
