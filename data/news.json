@@ -1,6 +1,27 @@
 {
-  "updated_at": "2026-12-27T23:54:50+00:00",
+  "updated_at": "2026-12-28T06:34:59+00:00",
   "items": [
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "今年のゲームプレイ動画を振り返る特別番組「【Google x Nintendo】YouTube Gaming Replay 2026」が本日プレミア公開。",
+      "link": "https://www.nintendo.com/jp/topics/article/bb3e678d-3243-4dd2-9253-64fd8275c7de",
+      "date": "2026-12-28 01:03"
+    },
+    {
+      "category": "ゲーム・IT",
+      "source": "任天堂",
+      "title": "「小芝風花のピクミンみ～つけた! in ニンテンドーミュージアム」の映像を公開しました。 小芝風花さんがニンテンドーミュージアムの展示を巡りながら、さまざまな場所に隠れたピクミンを探していきます。",
+      "link": "https://www.nintendo.com/jp/character/pikmin/special/index.html",
+      "date": "2026-12-28 01:00"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "SNS等で著名人になりすました広告による詐欺にご注意ください",
+      "link": "https://www.digital.go.jp/press/332a5246-3b7c-498f-a099-8e9ef0e2530a",
+      "date": "2026-12-28 00:55"
+    },
     {
       "category": "お金",
       "source": "日本銀行",
@@ -147,20 +168,6 @@
       "title": "広報誌「にちぎん」（2026年冬号掲載）",
       "link": "http://www.boj.or.jp/about/koho_nichigin/index.htm",
       "date": "2026-12-25 05:00"
-    },
-    {
-      "category": "国内",
-      "source": "デジタル庁",
-      "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
-      "link": "https://www.digital.go.jp/press/20261225_01",
-      "date": "2026-12-25 04:47"
-    },
-    {
-      "category": "国内",
-      "source": "デジタル庁",
-      "title": "ガバメントAI 源内におけるAIエージェント等の利用状況を公表します",
-      "link": "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442",
-      "date": "2026-12-25 04:27"
     },
     {
       "category": "ゲーム・IT",
@@ -503,13 +510,6 @@
     },
     {
       "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第1回）",
-      "link": "https://www.nintendo.com/jp/topics/article/52a25000-66fb-4f4b-b3e2-7a9686ed64e4",
-      "date": "2026-12-17 01:02"
-    },
-    {
-      "category": "ゲーム・IT",
       "source": "Apple Newsroom",
       "title": "Apple TV、2026年MLSカップを生中継でお届け",
       "link": "https://www.apple.com/jp/newsroom/2026/12/watch-the-2026-mls-cup-live-on-apple-tv/",
@@ -521,13 +521,6 @@
       "title": "資金循環統計（速報）（2026年第3四半期）",
       "link": "http://www.boj.or.jp/statistics/sj/sj.htm",
       "date": "2026-12-16 23:50"
-    },
-    {
-      "category": "ゲーム・IT",
-      "source": "任天堂",
-      "title": "「Hello! Pikmin 04 汽車」を公開しました。",
-      "link": "https://www.nintendo.com/jp/character/pikmin/hello-pikmin/index.html",
-      "date": "2026-12-16 14:01"
     },
     {
       "category": "お金",
