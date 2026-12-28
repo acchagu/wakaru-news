@@ -1,6 +1,62 @@
 {
-  "updated_at": "2026-12-28T06:34:59+00:00",
+  "updated_at": "2026-12-28T17:50:01+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "経営強化計画等の変更承認について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2.html",
+      "date": "2026-12-28 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "共同化措置実施計画の認定について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228/20261228.html",
+      "date": "2026-12-28 17:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「銀行法施行規則の一部を改正する内閣府令（案）」等について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261228-2/20261228.html",
+      "date": "2026-12-28 17:00"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "マイナポータルの一部機能停止に伴う各種申請・届出等への対応について",
+      "link": "https://www.digital.go.jp/press/20261228_01",
+      "date": "2026-12-28 11:18"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "その他,Japan Weeks 2026における講演資料を公表しました。",
+      "link": "https://www.fsa.go.jp/common/conference/danwa/index_kouen.html",
+      "date": "2026-12-28 11:00"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "外国監査法人等の廃業等の届出について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html",
+      "date": "2026-12-28 10:00"
+    },
+    {
+      "category": "国内",
+      "source": "デジタル庁",
+      "title": "ガバメントソリューションサービスで提供しているファイル共有サービス上のファイルの漏えいの可能性について（続報）",
+      "link": "https://www.digital.go.jp/press/2d392f0d-68ee-4c04-af72-9902e8dad315",
+      "date": "2026-12-28 08:59"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "外国為替市況（12月28日）",
+      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261228.pdf",
+      "date": "2026-12-28 08:40"
+    },
     {
       "category": "ゲーム・IT",
       "source": "任天堂",
@@ -35,6 +91,13 @@
       "title": "Appleが日本のお正月を祝う初売りを開催、店舗ではユニークな体験も",
       "link": "https://www.apple.com/jp/newsroom/2026/12/apple-celebrates-new-year-in-japan-with-unique-experiences-in-store-and-online/",
       "date": "2026-12-26"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "「経営者保証に関するガイドライン」等の活用実績（令和８年４月～令和８年９月末）について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/ginkou/20261225-2/20261225.html",
+      "date": "2026-12-25 18:00"
     },
     {
       "category": "お金",
@@ -77,34 +140,6 @@
       "title": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/sonota/20261225-2/20261225.html",
       "date": "2026-12-25 15:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "その他,令和８年度第２次補正予算（案）について公表しました。",
-      "link": "https://www.fsa.go.jp/common/budget/yosan/8youkyuu-5.html",
-      "date": "2026-12-25 14:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "令和９年度予算、機構・定員（案）について公表しました。",
-      "link": "https://www.fsa.go.jp/common/budget/yosan/9youkyuu-4.html",
-      "date": "2026-12-25 14:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "令和９年度税制改正大綱における金融庁関係の主要項目について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261225_2.html",
-      "date": "2026-12-25 11:30"
-    },
-    {
-      "category": "国内",
-      "source": "デジタル庁",
-      "title": "暗号安全確保およびPQC移行に向けたタスクフォース（PQC TF）を開催しました",
-      "link": "https://www.digital.go.jp/press/2b413c2c-c76c-4b3c-a3e9-41b22beb1f1d",
-      "date": "2026-12-25 09:05"
     },
     {
       "category": "お金",
@@ -535,13 +570,6 @@
       "title": "業態別の日銀当座預金残高（11月）",
       "link": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
       "date": "2026-12-16 08:00"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "長・短期プライムレート（主要行）の推移",
-      "link": "http://www.boj.or.jp/statistics/dl/loan/prime/prime.htm",
-      "date": "2026-12-16 00:00"
     },
     {
       "category": "海外",
