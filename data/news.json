@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-28T17:50:01+00:00",
+  "updated_at": "2026-12-29T01:55:17+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "貸出約定平均金利（11月）",
+      "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+      "date": "2026-12-28 23:50"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "「民間金融機関の資産・負債」の訂正について",
+      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261229a.htm",
+      "date": "2026-12-28 23:50"
+    },
     {
       "category": "お金",
       "source": "金融庁",
@@ -423,13 +437,6 @@
       "date": "2026-12-22 08:00"
     },
     {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "日本銀行政策委員会月報（令和8年11月号）",
-      "link": "http://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2611.htm",
-      "date": "2026-12-22 07:30"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第2回）",
@@ -556,20 +563,6 @@
       "title": "資金循環統計（速報）（2026年第3四半期）",
       "link": "http://www.boj.or.jp/statistics/sj/sj.htm",
       "date": "2026-12-16 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "外国為替市況（12月16日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261216.pdf",
-      "date": "2026-12-16 08:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "業態別の日銀当座預金残高（11月）",
-      "link": "http://www.boj.or.jp/statistics/boj/other/cabs/cabs.xlsx",
-      "date": "2026-12-16 08:00"
     },
     {
       "category": "海外",
