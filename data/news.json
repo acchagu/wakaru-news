@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-29T23:39:41+00:00",
+  "updated_at": "2026-12-30T06:28:49+00:00",
   "items": [
+    {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "決済動向（11月）",
+      "link": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
+      "date": "2026-12-30 02:00"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "「貸出約定平均金利」の訂正について",
+      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261230b.pdf",
+      "date": "2026-12-29 23:50"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "「利率別貸出金」の訂正について",
+      "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261230a.htm",
+      "date": "2026-12-29 23:50"
+    },
+    {
+      "category": "お金",
+      "source": "日本銀行 統計",
+      "title": "（統計の注釈）量的金融指標（市場規模・残高等）／金融機関の資産・負債等",
+      "link": "http://www.boj.or.jp/statistics/outline/note/notest32.htm",
+      "date": "2026-12-29 23:50"
+    },
     {
       "category": "お金",
       "source": "日本銀行 統計",
@@ -326,13 +354,6 @@
       "date": "2026-12-24 06:00"
     },
     {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "【講演】植田総裁「AIと日本経済」（日本経済団体連合会審議員会）",
-      "link": "http://www.boj.or.jp/about/press/koen_2026/ko261224a.htm",
-      "date": "2026-12-24 03:47"
-    },
-    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "好きなキャラクターのアイコンを作ってみませんか？ これまで配布したアイコンパーツが日替わりで再登場。",
@@ -345,13 +366,6 @@
       "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第3回）",
       "link": "https://www.nintendo.com/jp/topics/article/65ab8a0b-83f5-4c5e-b4bf-486c030a7ba5",
       "date": "2026-12-24 01:03"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行",
-      "title": "【挨拶】神山理事「踊り場から階段へ」（第12回中央銀行デジタル通貨に関する連絡協議会）",
-      "link": "http://www.boj.or.jp/about/press/koen_2026/ko261224b.htm",
-      "date": "2026-12-24 01:00"
     },
     {
       "category": "国内",
@@ -445,6 +459,13 @@
       "date": "2026-12-22 08:00"
     },
     {
+      "category": "お金",
+      "source": "日本銀行",
+      "title": "日本銀行政策委員会月報（令和8年11月号）",
+      "link": "http://www.boj.or.jp/about/organization/policyboard/pb_geppo/pbgp2611.htm",
+      "date": "2026-12-22 07:30"
+    },
+    {
       "category": "ゲーム・IT",
       "source": "任天堂",
       "title": "「Hello! インディー」ZUN × トビー・フォックス インタビュー（第2回）",
@@ -458,13 +479,6 @@
       "link": "http://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "date": "2026-12-22 01:00",
       "ai_explanation": "【何があった？】\n日本の中央銀行（国のお金を管理する特別な銀行）である日本銀行が、12月20日時点での自分たちの財産やお金の出入りの状況をまとめた定期レポートを発表しました。\n「旬（しゅん）」とは約10日間のことで、日銀は10日ごとにこの記録を公表しています。\n\n【たとえると？】\n「ドラゴンクエスト」でたとえます。\n町にある「ゴールド銀行（お金やアイテムを預ける施設）」が、10日ごとに「いま金庫の中にどれだけのゴールドや預かり物があるか」を用紙に書き出して、冒険者たちに見えるよう貼り出しているような状況です。\n\n【つまり？】\n国全体のお金をコントロールしている大元の銀行が、金庫の中身が今どうなっているのかを定期的にチェックし、きちんと世の中に公開しているということです。\n\n【ワイに関係ある？】\n「ほぼない」\n定期的に出される事務的な財産報告の発表そのものが、一般の人の日々の生活や買い物に直接影響を与えることは基本的にないためです。"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "外国為替市況（12月21日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261221.pdf",
-      "date": "2026-12-21 08:40"
     },
     {
       "category": "国内",
@@ -486,21 +500,6 @@
       "title": "サービス産業動態統計調査（2026年（令和8年）10月分速報、2026年（令和8年）7月分確報）",
       "link": "https://www.stat.go.jp/data/mbss/kekka.html",
       "date": "2026-12-21"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "FSBレポ統計の日本分集計結果",
-      "link": "http://www.boj.or.jp/statistics/bis/repo/index.htm",
-      "date": "2026-12-20 23:50"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "外国為替市況（12月18日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261218.pdf",
-      "date": "2026-12-18 08:40",
-      "ai_explanation": "【何があった？】\n12月18日時点での、日本のお金（円）と外国のお金（アメリカのドルなど）を交換するときのバランス（値段）がどう動いたかという記録・報告です。外国為替市況（がいこくかわせしきょう）とは、国同士のお金を両替するときの最新の状況のことです。\n\n【たとえると？】\n「ポケモン」\n旅の途中で立ち寄るフレンドリィショップで、道具を買い取る時や買う時の価格バランスが毎日少しずつ変わる世界を想像してください。このニュースは「12月18日現在の、道具とお金の交換レートはこうなっています」と掲示板に貼り出されたような状況です。\n\n【つまり？】\n日本のお金の価値が外国のお金に対して強くなったのか、あるいは弱くなったのかという、その日の力関係の記録です。\n\n【ワイに関係ある？】\n少しある\n為替（両替の値段）の動きは、将来的に輸入食品やガソリンなどの身近なものの値段に影響しますが、この見出しだけでは円が高くなったのか安くなったのかまでは分からないためです。"
     },
     {
       "category": "ゲーム・IT",
@@ -536,13 +535,6 @@
       "title": "小売物価統計調査 主要品目の都市別小売価格（2026年11月分）",
       "link": "https://www.stat.go.jp/data/kouri/doukou/3.html",
       "date": "2026-12-18"
-    },
-    {
-      "category": "お金",
-      "source": "日本銀行 統計",
-      "title": "外国為替市況（12月17日）",
-      "link": "http://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261217.pdf",
-      "date": "2026-12-17 08:45"
     },
     {
       "category": "ゲーム・IT",
