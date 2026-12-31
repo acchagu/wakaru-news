@@ -1,6 +1,13 @@
 {
-  "updated_at": "2026-12-31T02:43:30+00:00",
+  "updated_at": "2026-12-31T10:56:46+00:00",
   "items": [
+    {
+      "category": "国内",
+      "source": "総務省統計局",
+      "title": "統計トピックスNo.150「未（ひつじ）年生まれ」と「新成人」の人口",
+      "link": "https://www.stat.go.jp/data/jinsui/topics/topi1500.html",
+      "date": "2026-12-31"
+    },
     {
       "category": "お金",
       "source": "日本銀行 統計",
@@ -57,6 +64,13 @@
       "title": "「民間金融機関の資産・負債」の訂正について",
       "link": "http://www.boj.or.jp/statistics/outline/notice_2026/not261229a.htm",
       "date": "2026-12-28 23:50"
+    },
+    {
+      "category": "お金",
+      "source": "金融庁",
+      "title": "年末年始におけるサイバーセキュリティ対策の徹底について公表しました。",
+      "link": "https://www.fsa.go.jp/news/r8/sonota/20261228-2/20261228-2.html",
+      "date": "2026-12-28 18:00"
     },
     {
       "category": "お金",
@@ -189,13 +203,6 @@
       "source": "金融庁",
       "title": "G-SIB及びD-SIBの資本賦課水準の変更について公表しました。",
       "link": "https://www.fsa.go.jp/news/r8/ginkou/20261225.html",
-      "date": "2026-12-25 15:00"
-    },
-    {
-      "category": "お金",
-      "source": "金融庁",
-      "title": "「非課税口座に受け入れることができる上場株式等の範囲に関する基準」の一部改正について公表しました。",
-      "link": "https://www.fsa.go.jp/news/r8/sonota/20261225-2/20261225.html",
       "date": "2026-12-25 15:00"
     },
     {
@@ -575,13 +582,6 @@
       "source": "総務省統計局",
       "title": "2026年（令和8年）科学技術研究調査結果",
       "link": "https://www.stat.go.jp/data/kagaku/kekka/index.html",
-      "date": "2026-12-15"
-    },
-    {
-      "category": "国内",
-      "source": "総務省統計局",
-      "title": "「ビジネスパーソン向け統計データ利活用セミナー」の受講者募集中！",
-      "link": "https://www.stat.go.jp/rikatsuyou/training/index.html#business",
       "date": "2026-12-15"
     },
     {
